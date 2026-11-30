@@ -111,7 +111,18 @@ ul { padding: 0; list-style: none; }
   .portfolio { height: auto; padding: 60px 0; }
   .portfolio__viewport { position: relative; inset: auto; width: 100%; height: auto; overflow-x: auto; padding-inline: 24px; scroll-snap-type: x mandatory; }
   .portfolio__track { gap: 20px; }
-  .portfolio__card { width: min(78vw, 700px); height: auto; aspect-ratio: 1160 / 782; scroll-snap-align: center; }
+  .portfolio__card { width: min(78vw, 700px); height: auto; aspect-ratio: 1160 / 782; scroll-snap-align: center; 
+    position: relative;
+  }
+  .back{
+    border: 1px red;
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: 0;left: 0; right: 0; bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+  }
   .footer__figure--left { left: 0; }
   .footer__figure--right { right: 0; left: auto; }
 }
