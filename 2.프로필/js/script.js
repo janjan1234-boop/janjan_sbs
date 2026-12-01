@@ -1,21 +1,29 @@
-$(document).ready(function(){
-    $(".web_btn").click(function(){
-        $(".project-popup").addClass("active");
-    });
-});
+/* global jQuery */
+jQuery(function ($) {
+    const projectPopup = document.getElementById('project-popup');
+    const buttons = document.querySelectorAll('.web_btn, .pro_btn, .pdf_btn');
+    let popupTrigger = null;
 
-$(document).ready(function(){
-    $(".project-popup__close").click(function(){
-        $(".project-popup").removeClass("active");
-    });
+   if (projectPopup) {
+        buttons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                popupTrigger = button;
+                if (!projectPopup.open) projectPopup.showModal();
+            });
+        });
 
-    $(".popup-img").click(function(){
-    const number = 4;
-    
-    if (number % 2 === 0) {
+        projectPopup.addEventListener('close', function () {
+            if (popupTrigger) popupTrigger.focus();
+        });
+    }
+
+    $('.popup-img').click(function () {
+        const number = 4;
+
+        if (number % 2 === 0) {
             console.log('짝수');
-       } else {
+        } else {
             console.log('홀수');
-}
+        }
     });
 });

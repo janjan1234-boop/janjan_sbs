@@ -3,19 +3,6 @@
   'use strict';
 
   $(function () {
-    const projectPopup = document.getElementById('project-popup');
-    const processButton = document.querySelector('.pro_btn');
-
-    if (projectPopup && processButton) {
-      processButton.addEventListener('click', function () {
-        if (!projectPopup.open) projectPopup.showModal();
-      });
-
-      projectPopup.addEventListener('close', function () {
-        processButton.focus();
-      });
-    }
-
     if (!$ || !window.gsap || !window.ScrollTrigger) return;
 
     gsap.registerPlugin(ScrollTrigger);

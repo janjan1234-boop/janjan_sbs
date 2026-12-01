@@ -377,12 +377,11 @@ button {
   position: fixed;
   inset: 0;
   width: min(1440px, calc(100vw - 48px));
-  /* height: min(782px, calc(100dvh - 48px)); */
-  height: 90%;
+  height: min(782px, calc(100dvh - 48px));
   max-width: none;
   max-height: none;
   margin: auto;
-  padding: 0;
+  padding: 24px;
   border: 1px solid #333;
   background: #fff;
   display: none;
@@ -391,27 +390,22 @@ button {
 
 .project-popup[open] {
   display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
 }
 
 .project-popup::backdrop {
   background: rgba(0, 0, 0, 0.7);
 }
 
-.project-popup__panel {
-  position: relative;
-  display: grid;
-  place-items: center;
-  width: 100%;
-  height: 100%;
+.pj-top-box {
+  display: flex;
+  align-items: center;
+  justify-content:flex-end;
+  gap: 8px;
 }
 
 .project-popup__close {
-  position: absolute;
-  top: 24px;
-  right: 24px;
-}
-.project-popup.active{
-  display: flex;
+  margin: 0;
 }
 .popup-img:hover{
   font-weight: 700;
@@ -419,7 +413,7 @@ button {
 
 .pj-img-box{
   border: 1px solid red;
-  flex-grow: 1;
+  min-height: 0;
   width: 100%;
   background-color: #f1f1f1;
   display: none;
