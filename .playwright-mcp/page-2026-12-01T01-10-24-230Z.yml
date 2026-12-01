@@ -1,0 +1,18 @@
+- main [ref=e2]:
+  - region "WEB DESIGNER PORTFOLIO" [ref=e3]:
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: KANG AERAN
+      - paragraph [ref=e9]: 2026 - 2027
+  - region "Resume" [ref=e10]
+  - region "포트폴리오 프로젝트" [ref=e14]:
+    - generic [ref=e16]:
+      - figure [ref=e17]:
+        - img "가고팝 모바일 서비스 디자인" [ref=e18]
+        - generic [ref=e19]:
+          - button "WEBSITE" [ref=e20] [cursor=pointer]
+          - button "PROCESS" [ref=e21] [cursor=pointer]
+          - button "PDF" [ref=e22] [cursor=pointer]
+      - figure [ref=e23]:
+        - img "웹 서비스 화면 디자인" [ref=e24]
+      - figure [ref=e25]:
+        - img "나심환 브랜드와 모바일 서비스 디자인" [ref=e26]
