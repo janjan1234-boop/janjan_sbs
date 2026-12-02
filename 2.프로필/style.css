@@ -323,6 +323,7 @@ button {
 
 .portfolio__track {
   display: flex;
+  gap: 20px;
   width: max-content;
   height: 100%;
   will-change: transform;
@@ -663,10 +664,6 @@ button {
     overflow-x: auto;
     padding-inline: 24px;
     scroll-snap-type: x mandatory;
-  }
-
-  .portfolio__track {
-    gap: 20px;
   }
 
   .portfolio__card {
