@@ -14,6 +14,32 @@
 </head>
 <body>
   <main>
+    <section class="ka-first-glide" aria-labelledby="ka-first-glide-name">
+      <div class="ka-first-glide__art" aria-hidden="true">
+        <img class="ka-first-glide__background" src="assets/first-glide/hero-texture.png" alt="">
+        <img class="ka-first-glide__stars" src="assets/first-glide/star-field.png" alt="">
+        <img class="ka-first-glide__stars" src="assets/first-glide/star-field.png" alt="">
+        <img class="ka-first-glide__stars ka-first-glide__stars--reflected" src="assets/first-glide/star-field.png" alt="">
+        <svg class="ka-first-glide__trail" viewBox="0 0 1920 950" aria-hidden="true" focusable="false">
+          <defs>
+            <mask id="ka-first-glide-mask" maskUnits="userSpaceOnUse" x="-100" y="-100" width="2120" height="1150">
+              <path id="ka-first-glide-path" d="M 405 -3 C 245 50 57 108 59 200 C 61 292 197 328 339 358 C 470 388 544 414 535 463 C 523 518 336 538 329 617 C 321 722 572 810 883 834 C 1158 856 1457 841 1574 768" fill="none" stroke="white" stroke-width="116" stroke-linecap="round"/>
+            </mask>
+          </defs>
+          <g mask="url(#ka-first-glide-mask)">
+            <image class="ka-first-glide__glow" href="assets/first-glide/light-trail.png" x="0" y="0" width="1667.904" height="938.22" preserveAspectRatio="none"/>
+            <image href="assets/first-glide/light-trail.png" x="0" y="0" width="1667.904" height="938.22" preserveAspectRatio="none"/>
+          </g>
+        </svg>
+        <img class="ka-first-glide__dancer" src="assets/first-glide/dancer.png" alt="">
+        <img class="ka-first-glide__star" src="assets/first-glide/hero-star.png" alt="">
+      </div>
+      <div class="ka-first-glide__heading" lang="en">
+        <h1 id="ka-first-glide-name">KANG AERAN</h1>
+        <p>WEB DESIGNER PORTFOLIO</p>
+      </div>
+    </section>
+
     <section class="hero" aria-labelledby="hero-title">
       <img class="hero__background" src="../image/bg_img.png" alt="" aria-hidden="true">
       <img class="hero__silhouette" src="../image/silhouette_img.png" alt="" aria-hidden="true">
@@ -146,5 +172,8 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
   <script src="./script.js" defer></script>
+  <script defer src="assets/first-glide/jquery.min.js"></script>
+<script defer src="assets/first-glide/gsap.min.js"></script>
+<script defer src="landing.js"></script>
 </body>
 </html>

@@ -830,3 +830,161 @@ button {
   }
 
 }
+
+/* 랜딩페이지 스타일 추가 */
+@font-face {
+  font-family: "KA Landing Pretendard";
+  src: url("assets/first-glide/pretendard.woff2") format("woff2");
+  font-weight: 45 920;
+  font-display: swap;
+}
+
+.ka-first-glide {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  width: 100%;
+  aspect-ratio: 1920 / 950;
+  overflow: hidden;
+  background: #f1eaf7;
+  color: #48345e;
+  font-family: "KA Landing Pretendard", "Malgun Gothic", sans-serif;
+}
+
+.ka-first-glide__art,
+.ka-first-glide__background,
+.ka-first-glide__stars,
+.ka-first-glide__trail,
+.ka-first-glide__dancer,
+.ka-first-glide__star,
+.ka-first-glide__heading {
+  position: absolute;
+  box-sizing: border-box;
+}
+
+.ka-first-glide__art {
+  inset: 0;
+  pointer-events: none;
+}
+
+.ka-first-glide__art img {
+  display: block;
+  max-width: none;
+  margin: 0;
+}
+
+.ka-first-glide__background,
+.ka-first-glide__stars {
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 114%;
+  object-fit: cover;
+}
+
+.ka-first-glide__stars--reflected {
+  inset: 43.58% 5.52% auto auto;
+  transform: rotate(180deg);
+}
+
+.ka-first-glide__trail {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ka-first-glide__glow {
+  filter: blur(19px);
+  mix-blend-mode: screen;
+  opacity: 0.8;
+}
+
+.ka-first-glide__dancer {
+  left: 15.47%;
+  top: 26.42%;
+  width: 15.78%;
+  height: 39.47%;
+  object-fit: cover;
+}
+
+.ka-first-glide__star {
+  left: 84.79%;
+  top: 59.47%;
+  width: 5.21%;
+  height: 10.53%;
+  object-fit: cover;
+  object-position: bottom;
+}
+
+.ka-first-glide__heading {
+  left: 69.69%;
+  top: 69.58%;
+  white-space: nowrap;
+}
+
+.ka-first-glide__heading h1,
+.ka-first-glide__heading p {
+  margin: 0;
+  font-family: inherit;
+}
+
+.ka-first-glide__heading h1 {
+  color: inherit;
+  font-size: clamp(21px, 2.6vw, 64px);
+  font-weight: 800;
+  line-height: 1.8;
+  letter-spacing: -0.01em;
+}
+
+.ka-first-glide__heading p {
+  color: #6b4d8b;
+  font-size: clamp(12px, 1.35vw, 33px);
+  line-height: 1.5;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 760px) {
+  .ka-first-glide {
+    aspect-ratio: auto;
+    min-height: clamp(385px, 95vw, 610px);
+  }
+
+  .ka-first-glide__background,
+  .ka-first-glide__stars {
+    height: 100%;
+    object-position: 24% center;
+  }
+
+  .ka-first-glide__trail {
+    inset: 15% auto auto 0;
+    width: 125%;
+    height: auto;
+  }
+
+  .ka-first-glide__dancer {
+    left: 19%;
+    top: calc(15% + 13vw);
+    width: 22%;
+    height: auto;
+  }
+
+  .ka-first-glide__star {
+    inset: auto 5% 35% auto;
+    width: 46px;
+    height: 46px;
+  }
+
+  .ka-first-glide__heading {
+    inset: auto 7% 15% auto;
+  }
+
+  .ka-first-glide__heading h1 {
+    font-size: clamp(25px, 6vw, 43px);
+    line-height: 1.3;
+  }
+
+  .ka-first-glide__heading p {
+    font-size: clamp(13px, 3vw, 22px);
+  }
+}
+
