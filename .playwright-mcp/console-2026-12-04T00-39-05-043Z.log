@@ -1,0 +1,42 @@
+[    4503ms] [ERROR] Executing inline event handler violates the following Content Security Policy directive 'script-src 'nonce-CBg_SvYup2gnzn-2cw3YDw' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:'. Note that 'unsafe-inline' is ignored if either a hash or nonce value is present in the source list. The action has been blocked. @ https://www.google.com/search?q=behance&oq=behance&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIMCAEQABgUGIcCGIAEMgcIAhAAGIAEMgcIAxAAGIAEMgcIBBAAGIAEMgcIBRAAGIAEMgcIBhAAGIAEMgYIBxAFGEDSAQgzMTUwajBqN6gCCLACAfEFBiPWv4yCjEo&sourceid=chrome&source=chrome.ob&ie=UTF-8:1
+[    5359ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.behance.net/:1
+[    5905ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/:13
+[    6115ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams, variant @ https://www.behance.net/:13
+[    6147ms] [WARNING] All required parameters not yet supplied: authParams @ https://www.behance.net/:13
+[    6203ms] [LOG] {portEvent: MessageEvent} @ https://auth-light.identity.adobe.com/sentry/iframe/index.html?client_id=BehanceWebSusi1&relay=8af301b5-e95c-4cb3-8514-44c3e1c8ed3d&asserted_origin=https%3A%2F%2Fwww.behance.net:365
+[    6205ms] [LOG] {event: Object} @ https://auth-light.identity.adobe.com/sentry/iframe/index.html?client_id=BehanceWebSusi1&relay=8af301b5-e95c-4cb3-8514-44c3e1c8ed3d&asserted_origin=https%3A%2F%2Fwww.behance.net:189
+[    6236ms] [LOG] {portEvent: MessageEvent} @ https://auth-light.identity.adobe.com/sentry/iframe/index.html?client_id=BehanceWebSusi1&relay=8af301b5-e95c-4cb3-8514-44c3e1c8ed3d&asserted_origin=https%3A%2F%2Fwww.behance.net:365
+[    6236ms] [LOG] {event: Object} @ https://auth-light.identity.adobe.com/sentry/iframe/index.html?client_id=BehanceWebSusi1&relay=8af301b5-e95c-4cb3-8514-44c3e1c8ed3d&asserted_origin=https%3A%2F%2Fwww.behance.net:189
+[    6562ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://www.behance.net/:13
+[    8770ms] [ERROR] Failed to load resource: the server responded with a status of 412 () @ https://use.typekit.net/tra0jgq.css:1
+[    9128ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://auth.services.adobe.com/signin/v2/tokens?credential=sso&checkReauth=false&puser=&t2Only=false&euid=&pbaPolicy=:1
+[    9594ms] [ERROR] Connecting to 'https://bfp.adobe.com/bfp/v1/bfp-worker.min.js' violates the following Content Security Policy directive: "connect-src 'self' https://use.typekit.net https://p.typekit.net https://performance.typekit.net https://primer.typekit.net https://arks-client.adobe.com https://adobe-api.arkoselabs.com https://client-api.arkoselabs.com https://cdn.arkoselabs.com https://status.arkoselabs.com https://bfp.adobe.com/bfp/v1/bfp.min.js https://idg.adobe.com/v1/api/bfp_capture https://bfp-stage.adobe.com/bfp/v1/bfp.min.js https://idg-stage.adobe.com/v1/api/bfp_capture https://commerce.adobe.com https://commerce-stg.adobe.com https://arp.adobe.io https://arp-stage.adobe.io https://arp.adobe.com https://arp-stage.adobe.com https://*.forter.com https://api.openai.com/v1/watchwood/ https://d2txqegjuzimaf.cloudfront.net https://d1cs8rv7y10x0a.cloudfront.net https://accounts.google.com/gsi/ https://assets.adobedtm.com https://sstats.adobe.com https://dpm.demdex.net https://dcs.adobedc.net/ https://*.nr-data.net https://cdn.cookielaw.org https://geolocation.onetrust.com/ https://privacyportal.onetrust.com/ https://auth-api.services.adobe.com https://auth-api-i.services.adobe.com https://delegated.adobelogin.com https://delegated.identity.adobe.com https://federatedid-na1.services.adobe.com/federated/ https://server.messaging.adobe.com https://cc-api-behance.adobe.io https://cc-api-data.adobe.io https://sso.behance.net https://auth-stg1.services.adobe.com https://auth-api-stg1.services.adobe.com https://delegated-stg1.adobelogin.com https://delegated.identity-stage.adobe.com https://federatedid-na1-stg1.services.adobe.com/federated/ https://stage-client.messaging.adobe.com https://stage-server.messaging.adobe.com https://cc-api-behance-stage.adobe.io https://sso.s2stagehance.com https://sso.stage.cloud.adobe.io https://sso-stage.behance.dev https://sso-stage.adobe.net http://localhost.corp.adobe.com:8080 http://localhost.corp.adobe.com:4000/ https://stats.adobe.com/ https://assistant-qe.adobe.io https://assistant-stage.adobe.io https://assistant.adobe.io". The action has been blocked. @ https://bfp.adobe.com/bfp/v1/bfp.min.js:1
+[    9595ms] [ERROR] Fetch API cannot load https://bfp.adobe.com/bfp/v1/bfp-worker.min.js. Refused to connect because it violates the document's Content Security Policy. @ https://bfp.adobe.com/bfp/v1/bfp.min.js:1
+[   10269ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ https://bfp.adobe.com/bfp/v1/bfp.min.js:1
+[   11397ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   11399ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   11399ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   11399ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   16234ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   16235ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   16235ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   16235ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   18012ms] [LOG] Showing noCodeHelp toast after mfaNoCodeHelpTimeoutSeconds(e){return P.factors.passwordless===e?5:20}s @ https://auth.services.adobe.com/assets/progressive-profile-BytxPb_6.js:1
+[   38017ms] [LOG] Clearing noCodeHelp timer @ https://auth.services.adobe.com/assets/progressive-profile-BytxPb_6.js:1
+[   38017ms] [LOG] Changing toast to noCodeHelp @ https://auth.services.adobe.com/assets/progressive-profile-BytxPb_6.js:1
+[   49750ms] [LOG] Changing toast to hidden @ https://auth.services.adobe.com/assets/progressive-profile-BytxPb_6.js:1
+[   50098ms] [LOG] Setting result approved for challenge @ https://auth.services.adobe.com/assets/index-CfsYlVPi.js:2
+[   57108ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://adobeid-na1.services.adobe.com/favicon.ico:1
+[   60496ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/?isa0=1:13
+[   60782ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/?isa0=1:13
+[   95692ms] [ERROR] Failed to load resource: the server responded with a status of 412 () @ https://use.typekit.net/tra0jgq.css:1
+[  101212ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/:13
+[  101440ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/:13

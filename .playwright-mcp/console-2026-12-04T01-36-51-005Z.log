@@ -1,0 +1,8 @@
+[      17ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/js/sb_common.js?var=2026120435591320114035:1
+[      28ms] [LOG] JQMIGRATE: Migrate is installed, version 1.4.1 @ https://1912herb.com/js/jquery-migrate-1.4.1.min.js?ver=1791777827:2
+[     186ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff2:1
+[     186ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff2:1
+[     239ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.woff:1
+[     239ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.woff:1
+[     267ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothic.ttf:1
+[     267ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://www.gdweb.co.kr/_common/fonts/NanumBarunGothicBold.ttf:1
