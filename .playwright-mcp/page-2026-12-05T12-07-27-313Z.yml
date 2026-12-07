@@ -1,0 +1,371 @@
+- generic [ref=e6]:
+  - banner [ref=e8]:
+    - generic [ref=e10]:
+      - button "로그인" [ref=e11] [cursor=pointer]
+      - button "무료로 회원가입" [ref=e12] [cursor=pointer]
+  - generic [ref=e14]:
+    - main [ref=e15]:
+      - region "브랜드 기억 확인" [ref=e17]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - complementary [ref=e21]:
+              - paragraph [ref=e22]: 공유된 ChatGPT 채팅의 사본입니다. 이 사본은 메모리에 추가되지 않습니다.
+              - button "대화 신고" [ref=e23] [cursor=pointer]
+              - separator "목요일 오전 12:43" [ref=e25]:
+                - time [ref=e26]: 목요일 오전 12:43
+            - list "대화" [ref=e30]:
+              - listitem [ref=e31]
+              - listitem [ref=e32]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e33]
+                - group "응답 작업" [ref=e34]:
+                  - button "응답 복사" [ref=e35] [cursor=pointer]
+                  - status [ref=e38]
+                  - button "공유하기" [disabled] [ref=e40]
+              - listitem [ref=e43]
+              - listitem [ref=e44]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e45]
+                - generic [ref=e46]: 1m 25s 동안 처리함
+                - group "응답 작업" [ref=e57]:
+                  - button "응답 복사" [ref=e58] [cursor=pointer]
+                  - status [ref=e61]
+                  - button "공유하기" [disabled] [ref=e63]
+              - listitem [ref=e66]
+              - listitem [ref=e67]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e68]
+                - generic [ref=e69]: 1m 1s 동안 처리함
+                - group "응답 작업" [ref=e80]:
+                  - button "응답 복사" [ref=e81] [cursor=pointer]
+                  - status [ref=e84]
+                  - button "공유하기" [disabled] [ref=e86]
+              - listitem [ref=e89]
+              - listitem [ref=e90]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e91]
+                - generic [ref=e92]: 1m 57s 동안 처리함
+                - group "응답 작업" [ref=e103]:
+                  - button "응답 복사" [ref=e104] [cursor=pointer]
+                  - status [ref=e107]
+                  - button "공유하기" [disabled] [ref=e109]
+              - listitem [ref=e112]:
+                - heading "나의 말:" [level=4] [ref=e113]
+                - generic [ref=e114]:
+                  - list [ref=e115]:
+                    - listitem [ref=e116]: 파일을 업로드했습니다
+                    - listitem [ref=e117]: 파일을 업로드했습니다
+                    - listitem [ref=e118]: 파일을 업로드했습니다
+                  - paragraph [ref=e122]: 3개의 보고서가 있어. 각각 공통점 차이점을 찾아보고 추가하거나 개선 해야하는 부분이 있는지 체크해서 다시 리서치 및 기획 작성
+                  - generic [ref=e123]:
+                    - group:
+                      - button "복사"
+                      - status
+              - listitem [ref=e124]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e125]
+                - generic [ref=e126]: 3m 30s 동안 처리함
+                - group "응답 작업" [ref=e137]:
+                  - button "응답 복사" [ref=e138] [cursor=pointer]
+                  - status [ref=e141]
+                  - button "공유하기" [disabled] [ref=e143]
+              - listitem [ref=e146]
+              - listitem [ref=e147]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e148]
+                - generic [ref=e149]: 12s 동안 처리함
+                - group "응답 작업" [ref=e160]:
+                  - button "응답 복사" [ref=e161] [cursor=pointer]
+                  - status [ref=e164]
+                  - button "공유하기" [disabled] [ref=e166]
+              - listitem [ref=e169]
+              - listitem [ref=e170]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e171]
+                - generic [ref=e172]: 2m 동안 처리함
+                - group "응답 작업" [ref=e183]:
+                  - button "응답 복사" [ref=e184] [cursor=pointer]
+                  - status [ref=e187]
+                  - button "공유하기" [disabled] [ref=e189]
+              - listitem [ref=e192]
+              - listitem [ref=e193]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e194]
+                - group "응답 작업" [ref=e195]:
+                  - button "응답 복사" [ref=e196] [cursor=pointer]
+                  - status [ref=e199]
+                  - button "공유하기" [disabled] [ref=e201]
+              - listitem [ref=e204]
+              - listitem [ref=e205]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e206]
+                - generic [ref=e207]: 2m 31s 동안 처리함
+                - group "응답 작업" [ref=e218]:
+                  - button "응답 복사" [ref=e219] [cursor=pointer]
+                  - status [ref=e222]
+                  - button "공유하기" [disabled] [ref=e224]
+              - listitem [ref=e227]
+              - listitem [ref=e228]
+              - listitem [ref=e229]
+              - listitem [ref=e230]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e231]
+                - generic [ref=e232]: 4m 32s 동안 처리함
+                - group "응답 작업" [ref=e243]:
+                  - button "응답 복사" [ref=e244] [cursor=pointer]
+                  - status [ref=e247]
+                  - button "공유하기" [disabled] [ref=e249]
+              - listitem [ref=e252]
+              - listitem [ref=e253]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e254]
+                - generic [ref=e255]: 2m 38s 동안 처리함
+                - group "응답 작업" [ref=e266]:
+                  - button "응답 복사" [ref=e267] [cursor=pointer]
+                  - status [ref=e270]
+                  - button "공유하기" [disabled] [ref=e272]
+              - listitem [ref=e275]
+              - listitem [ref=e276]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e277]
+                - generic [ref=e278]: 5m 25s 동안 처리함
+                - group "응답 작업" [ref=e289]:
+                  - button "응답 복사" [ref=e290] [cursor=pointer]
+                  - status [ref=e293]
+                  - button "공유하기" [disabled] [ref=e295]
+              - listitem [ref=e298]
+              - listitem [ref=e299]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e300]
+                - generic [ref=e301]: 26s 동안 처리함
+                - group "응답 작업" [ref=e312]:
+                  - button "응답 복사" [ref=e313] [cursor=pointer]
+                  - status [ref=e316]
+                  - button "공유하기" [disabled] [ref=e318]
+              - listitem [ref=e321]
+              - listitem [ref=e322]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e323]
+                - group "응답 작업" [ref=e324]:
+                  - button "응답 복사" [ref=e325] [cursor=pointer]
+                  - status [ref=e328]
+                  - button "공유하기" [disabled] [ref=e330]
+              - listitem [ref=e333]
+              - listitem [ref=e334]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e335]
+                - generic [ref=e336]: 4m 41s 동안 처리함
+                - group "응답 작업" [ref=e347]:
+                  - button "응답 복사" [ref=e348] [cursor=pointer]
+                  - status [ref=e351]
+                  - button "공유하기" [disabled] [ref=e353]
+              - listitem [ref=e356]
+              - listitem [ref=e357]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e358]
+                - generic [ref=e359]: 12s 동안 처리함
+                - group "응답 작업" [ref=e370]:
+                  - button "응답 복사" [ref=e371] [cursor=pointer]
+                  - status [ref=e374]
+                  - button "공유하기" [disabled] [ref=e376]
+              - listitem [ref=e379]
+              - listitem [ref=e380]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e381]
+                - generic [ref=e382]: 13s 동안 처리함
+                - group "응답 작업" [ref=e393]:
+                  - button "응답 복사" [ref=e394] [cursor=pointer]
+                  - status [ref=e397]
+                  - button "공유하기" [disabled] [ref=e399]
+              - listitem [ref=e402]
+              - listitem [ref=e403]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e404]
+                - group "응답 작업" [ref=e405]:
+                  - button "응답 복사" [ref=e406] [cursor=pointer]
+                  - status [ref=e409]
+                  - button "공유하기" [disabled] [ref=e411]
+              - listitem [ref=e414]
+              - listitem [ref=e415]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e416]
+                - generic [ref=e417]: 3m 10s 동안 처리함
+                - group "응답 작업" [ref=e428]:
+                  - button "응답 복사" [ref=e429] [cursor=pointer]
+                  - status [ref=e432]
+                  - button "공유하기" [disabled] [ref=e434]
+              - listitem [ref=e437]
+              - listitem [ref=e438]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e439]
+                - group "응답 작업" [ref=e440]:
+                  - button "응답 복사" [ref=e441] [cursor=pointer]
+                  - status [ref=e444]
+                  - button "공유하기" [disabled] [ref=e446]
+              - listitem [ref=e449]
+              - listitem [ref=e450]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e451]
+                - generic [ref=e452]: 25s 동안 처리함
+                - group "응답 작업" [ref=e463]:
+                  - button "응답 복사" [ref=e464] [cursor=pointer]
+                  - status [ref=e467]
+                  - button "공유하기" [disabled] [ref=e469]
+              - listitem [ref=e472]
+              - listitem [ref=e473]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e474]
+                - generic [ref=e475]: 9s 동안 처리함
+                - group "응답 작업" [ref=e486]:
+                  - button "응답 복사" [ref=e487] [cursor=pointer]
+                  - status [ref=e490]
+                  - button "공유하기" [disabled] [ref=e492]
+              - listitem [ref=e495]
+              - listitem [ref=e496]
+              - listitem [ref=e497]
+              - listitem [ref=e498]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e499]
+                - generic [ref=e500]: 20s 동안 처리함
+                - group "응답 작업" [ref=e511]:
+                  - button "응답 복사" [ref=e512] [cursor=pointer]
+                  - status [ref=e515]
+                  - button "공유하기" [disabled] [ref=e517]
+              - listitem [ref=e520]
+              - listitem [ref=e521]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e522]
+                - generic [ref=e523]: 1m 41s 동안 처리함
+                - group "응답 작업" [ref=e534]:
+                  - button "응답 복사" [ref=e535] [cursor=pointer]
+                  - status [ref=e538]
+                  - button "공유하기" [disabled] [ref=e540]
+              - listitem [ref=e543]
+              - listitem [ref=e544]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e545]
+                - group "응답 작업" [ref=e546]:
+                  - button "응답 복사" [ref=e547] [cursor=pointer]
+                  - status [ref=e550]
+                  - button "공유하기" [disabled] [ref=e552]
+              - listitem [ref=e555]
+              - listitem [ref=e556]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e557]
+                - generic [ref=e558]: 15m 11s 동안 처리함
+                - group "응답 작업" [ref=e569]:
+                  - button "응답 복사" [ref=e570] [cursor=pointer]
+                  - status [ref=e573]
+                  - button "공유하기" [disabled] [ref=e575]
+              - listitem [ref=e578]
+              - listitem [ref=e579]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e580]
+                - generic [ref=e581]: 2m 11s 동안 처리함
+                - group "응답 작업" [ref=e592]:
+                  - button "응답 복사" [ref=e593] [cursor=pointer]
+                  - status [ref=e596]
+                  - button "공유하기" [disabled] [ref=e598]
+              - listitem [ref=e601]
+              - listitem [ref=e602]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e603]
+                - generic [ref=e604]: 1m 18s 동안 처리함
+                - group "응답 작업" [ref=e615]:
+                  - button "응답 복사" [ref=e616] [cursor=pointer]
+                  - status [ref=e619]
+                  - button "공유하기" [disabled] [ref=e621]
+              - listitem [ref=e624]
+              - listitem [ref=e625]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e626]
+                - group "응답 작업" [ref=e627]:
+                  - button "응답 복사" [ref=e628] [cursor=pointer]
+                  - status [ref=e631]
+                  - button "공유하기" [disabled] [ref=e633]
+              - listitem [ref=e636]
+              - listitem [ref=e637]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e638]
+                - group "응답 작업" [ref=e639]:
+                  - button "응답 복사" [ref=e640] [cursor=pointer]
+                  - status [ref=e643]
+                  - button "공유하기" [disabled] [ref=e645]
+              - listitem [ref=e648]
+              - listitem [ref=e649]
+              - listitem [ref=e650]
+              - listitem [ref=e651]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e652]
+                - generic [ref=e653]: 1m 22s 동안 처리함
+                - group "응답 작업" [ref=e664]:
+                  - button "응답 복사" [ref=e665] [cursor=pointer]
+                  - status [ref=e668]
+                  - button "공유하기" [disabled] [ref=e670]
+              - listitem [ref=e673]
+              - listitem [ref=e674]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e675]
+                - group "응답 작업" [ref=e676]:
+                  - button "응답 복사" [ref=e677] [cursor=pointer]
+                  - status [ref=e680]
+                  - button "공유하기" [disabled] [ref=e682]
+              - listitem [ref=e685]
+              - listitem [ref=e686]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e687]
+                - group "응답 작업" [ref=e688]:
+                  - button "응답 복사" [ref=e689] [cursor=pointer]
+                  - status [ref=e692]
+                  - button "공유하기" [disabled] [ref=e694]
+              - listitem [ref=e697]:
+                - heading "나의 말:" [level=4] [ref=e698]
+                - generic [ref=e699]:
+                  - paragraph [ref=e703]: "[R02](https://doi.org/10.1007/s10648-019-09498-w) 기존 DOI; 차총 앱 효과 직접 입증 아님에서 DOI; 가 무슨 뜻인지 설명해줘"
+                  - generic [ref=e704]:
+                    - group:
+                      - button "복사"
+                      - status
+              - listitem [ref=e705]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e706]
+                - group "응답 작업" [ref=e707]:
+                  - button "응답 복사" [ref=e708] [cursor=pointer]
+                  - status [ref=e711]
+                  - button "공유하기" [disabled] [ref=e713]
+              - listitem [ref=e716]:
+                - heading "나의 말:" [level=4] [ref=e717]
+                - generic [ref=e718]:
+                  - paragraph [ref=e722]: 그럼 DOI는 일반적으로 사용하는 말이 아닌 해당 논문의 식별번호라는 말이네?
+                  - generic [ref=e723]:
+                    - group:
+                      - button "복사"
+                      - status
+              - listitem [ref=e724]:
+                - heading "ChatGPT의 말:" [level=4] [ref=e725]
+                - group "응답 작업" [ref=e726]:
+                  - button "응답 복사" [ref=e727] [cursor=pointer]
+                  - status [ref=e730]
+                  - button "공유하기" [disabled] [ref=e732]
+          - paragraph [ref=e739]:
+            - generic [ref=e740]: ChatGPT는 AI라 실수할 수 있습니다.
+    - generic [ref=e742]:
+      - navigation "Sidebar shortcuts":
+        - link "ChatGPT 로고" [ref=e743] [cursor=pointer]:
+          - /url: /
+          - img "ChatGPT" [ref=e744]
+        - navigation "사이드바" [ref=e753]:
+          - link "새 채팅" [ref=e754] [cursor=pointer]:
+            - /url: /?noauth_recent_chat_failed=1
+          - link "이미지" [ref=e760] [cursor=pointer]:
+            - /url: /images
+          - link "쇼핑" [ref=e769] [cursor=pointer]:
+            - /url: /?shopping=1&noauth_recent_chat_failed=1
+          - link "플러그인" [ref=e774] [cursor=pointer]:
+            - /url: /plugins?plugins_landing=1
+          - link "플랜 및 가격 보기" [ref=e779] [cursor=pointer]:
+            - /url: https://openai.com/chatgpt/pricing/
+          - link "도움말" [ref=e789] [cursor=pointer]:
+            - /url: https://help.openai.com/ko-kr/collections/3742473-chatgpt
+          - button "심층 리서치" [ref=e798] [cursor=pointer]
+          - link "설정" [ref=e803] [cursor=pointer]:
+            - /url: /settings
+      - complementary "사이드바" [ref=e809]:
+        - button "사이드바 닫기" [disabled] [ref=e813]
+        - generic [ref=e818]:
+          - heading "내게 맞춘 응답을 받으세요" [level=2] [ref=e819]
+          - paragraph [ref=e820]: 로그인해 저장된 채팅에 기반해 답변을 받고, 이미지 생성 및 파일 업로드도 이용하세요.
+          - button "로그인" [ref=e821] [cursor=pointer]
+  - contentinfo [ref=e825]:
+    - generic [ref=e837]:
+      - generic [ref=e841]:
+        - generic [ref=e842]: ChatGPT와 채팅
+        - textbox "ChatGPT와 채팅" [ref=e845]:
+          - /placeholder: ChatGPT에게 물어보세요
+      - generic [ref=e846]:
+        - button "파일 등 추가" [ref=e848] [cursor=pointer]
+        - generic [ref=e851]:
+          - button "받아쓰기 시작" [ref=e853] [cursor=pointer]
+          - button "메시지 보내기" [disabled] [ref=e857]
+  - generic [ref=e862]:
+    - dialog "저희는 쿠키를 사용합니다":
+      - group "저희는 쿠키를 사용합니다" [ref=e863]:
+        - generic [ref=e864]:
+          - heading "저희는 쿠키를 사용합니다" [level=2] [ref=e865]
+          - paragraph [ref=e866]:
+            - text: 쿠키는 이 사이트의 기능 유지, 사용량 측정 및 마케팅 지원에 도움을 줍니다. 언제든지
+            - link "관리" [ref=e867] [cursor=pointer]:
+              - /url: /privacy?returnTo=%2F&chat_cookie_banner=1
+            - text: 에서 쿠키 설정을 변경할 수 있습니다.
+            - link "쿠키 정책" [ref=e868] [cursor=pointer]:
+              - /url: https://openai.com/policies/cookie-policy/
+            - text: 에서 자세히 알아보세요.
+        - generic [ref=e869]:
+          - button "비필수사항 거부" [ref=e870] [cursor=pointer]
+          - button "모두 허용" [ref=e871] [cursor=pointer]
