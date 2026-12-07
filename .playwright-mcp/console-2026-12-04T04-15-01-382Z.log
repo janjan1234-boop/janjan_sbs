@@ -1,0 +1,20 @@
+[      31ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.behance.net/:1
+[    2276ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/:13
+[    3142ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/:13
+[   11662ms] [ERROR] Failed to load resource: the server responded with a status of 412 () @ https://use.typekit.net/tra0jgq.css:1
+[   12160ms] [ERROR] Failed to load resource: the server responded with a status of 401 () @ https://auth.services.adobe.com/signin/v2/tokens?credential=sso&checkReauth=true&puser=&t2Only=false&euid=&pbaPolicy=:1
+[   13077ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13078ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13078ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13078ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13405ms] [WARNING] Blocked aria-hidden on an element because its descendant retained focus. The focus must not be hidden from assistive technology users. Avoid using aria-hidden on a focused element or its ancestor. Consider using the inert attribute instead, which will also prevent focus. For more details, see the aria-hidden section of the WAI-ARIA specification at https://w3c.github.io/aria/#aria-hidden.
+Element with focus: <div.Card__overlay>
+Ancestor with aria-hidden: <div#root> @ https://auth.services.adobe.com/ko_KR/deeplink.html?deeplink=ssofirst&callback=https%3A%2F%2Fims-na1.adobelogin.com%2Fims%2Fadobeid%2FBehanceWebSusi1%2FAdobeID%2Fcode%3Fredirect_uri%3Dhttps%253A%252F%252Fwww.behance.net%252Faccount%252Fsettings%26code_challenge_method%3Dplain%26use_ms_for_expiry%3Dtrue&client_id=BehanceWebSusi1&scope=AdobeID%2Copenid%2Cgnav%2Csao.cce_private%2Ccreative_cloud%2Ccreative_sdk%2Cbe.pro2.external_client%2Cadditional_info.roles%2Cims_cai.verifiedId.read%2Cims_cai.social.read%2Cims_cai.social.workplace.read%2Creauthenticated&relay=cfde1a79-0734-424e-9cd7-11b8658f9d6d&locale=ko_KR&flow_type=code&dctx_id=v%3A2%2Cs%2C179a5130-6796-11f0-8b7e-43217feca831&idp_flow_type=login&reauthenticate=check&s_p=google%2Ckakao%2Capple%2Cmicrosoft%2Cfacebook%2Cline&response_type=code&code_challenge_method=plain&redirect_uri=https%3A%2F%2Fwww.behance.net%2Faccount%2Fsettings&use_ms_for_expiry=true#/deeplink:1
+[   13498ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13499ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13499ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   13499ms] [ERROR] Failed to load resource: net::ERR_FAILED @ chrome-extension://invalid/:1
+[   16473ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/:13
+[   16697ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/:13
+[   20282ms] [LOG] Going to iterate over instancesSettings @ https://www.behance.net/loggedout/aerankang:13
+[   21835ms] [ERROR] Hydration completed but contains mismatches. @ https://www.behance.net/loggedout/aerankang:13

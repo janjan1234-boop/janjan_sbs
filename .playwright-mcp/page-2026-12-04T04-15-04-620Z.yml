@@ -1,0 +1,889 @@
+- generic [ref=f1e3]:
+  - progressbar [aria-hidden]
+  - generic [ref=f1e6]:
+    - navigation "사이트 전체":
+      - generic [ref=f1e8]:
+        - link "메인 콘텐츠로 건너뛰기" [ref=f1e9] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - link "바닥글로 건너뛰기" [ref=f1e10] [cursor=pointer]:
+          - /url: javascript:void(0)
+        - list "기본 탐색 데스크탑 메뉴" [ref=f1e11]:
+          - listitem [ref=f1e12]:
+            - link "behance.net으로 이동" [ref=f1e13] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=f1e19]:
+            - link "둘러보기" [ref=f1e20] [cursor=pointer]:
+              - /url: /?tracking_source=nav20
+          - listitem [ref=f1e22]:
+            - link "직업" [ref=f1e23] [cursor=pointer]:
+              - /url: /joblist?tracking_source=nav20
+          - listitem [ref=f1e25]:
+            - link "클라이언트 작업" [ref=f1e26] [cursor=pointer]:
+              - /url: /freelance/dashboard?tracking_source=nav20
+          - listitem [ref=f1e28]:
+            - generic [ref=f1e29] [cursor=pointer]:
+              - link "리소스" [ref=f1e32]:
+                - /url: /resources/commissions?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "리소스 옵션 열기"
+          - listitem [ref=f1e33]
+          - listitem [ref=f1e35]:
+            - generic [ref=f1e36] [cursor=pointer]:
+              - link "채용" [ref=f1e39]:
+                - /url: /hire?tracking_source=nav20
+              - generic:
+                - generic:
+                  - button "채용 옵션 열기"
+        - link "지금 구매" [ref=f1e41] [cursor=pointer]:
+          - /url: /pro?tracking_source=nav20&promoid=MYYBRNSY&comparisonmodal=true
+        - generic [ref=f1e43]:
+          - link "작업 공유" [ref=f1e46] [cursor=pointer]:
+            - /url: /portfolio/editor?tracking_source=upload
+          - generic:
+            - generic:
+              - button "내 작업 공유 옵션 열기"
+        - list [ref=f1e47]:
+          - listitem [ref=f1e48]:
+            - button "메시지" [ref=f1e52] [cursor=pointer]:
+              - img "받은 편지함" [ref=f1e53]
+          - listitem [ref=f1e58]:
+            - button "알림" [ref=f1e65] [cursor=pointer]:
+              - img "알림" [ref=f1e66]
+          - listitem [ref=f1e72] [cursor=pointer]:
+            - link "Aeran kang 님의 프로필" [ref=f1e75]:
+              - /url: https://www.behance.net/aerankang
+            - generic:
+              - generic:
+                - button "사용자 옵션 열기"
+        - generic [ref=f1e76]:
+          - link "adobe.com으로 이동" [ref=f1e79] [cursor=pointer]:
+            - /url: https://www.adobe.com?promoid=RTQCN3LX
+          - generic:
+            - generic:
+              - button "Adobe 옵션 열기"
+    - generic [ref=f1e91]:
+      - main [ref=f1e92]:
+        - generic [ref=f1e94]:
+          - generic [ref=f1e96]:
+            - button "검색 결과를 필터링하세요. 필터와 결과 사이를 전환하려면 F6 키를 누르세요." [ref=f1e97] [cursor=pointer]:
+              - generic [ref=f1e102]: 필터
+            - generic [ref=f1e105]:
+              - form "Behance 검색" [ref=f1e111]:
+                - combobox "Behance 검색" [ref=f1e112]
+              - navigation [ref=f1e113]:
+                - generic [ref=f1e114]:
+                  - link "프로젝트" [ref=f1e115] [cursor=pointer]:
+                    - /url: /search/projects
+                  - link "인물" [ref=f1e116] [cursor=pointer]:
+                    - /url: /search/users
+                  - link "에셋" [ref=f1e117] [cursor=pointer]:
+                    - /url: /search/assets
+                  - link "이미지" [ref=f1e118] [cursor=pointer]:
+                    - /url: /search/images
+                - button "이미지로 검색" [ref=f1e121] [cursor=pointer]
+            - button "정렬 - Recommended" [ref=f1e127] [cursor=pointer]:
+              - generic [ref=f1e131]: 추천
+          - generic [ref=f1e137]:
+            - generic [ref=f1e141]:
+              - navigation "카테고리 캐러셀 탐색" [ref=f1e142]:
+                - list [ref=f1e143]:
+                  - listitem [ref=f1e144]:
+                    - link "추천 항목 별 모양 아이콘 For You" [ref=f1e145] [cursor=pointer]:
+                      - /url: /for_you
+                      - generic [ref=f1e148]:
+                        - img "추천 항목 별 모양 아이콘" [ref=f1e149]
+                        - generic [ref=f1e152]: For You
+                  - listitem [ref=f1e153]:
+                    - link "팔로잉 하트 아이콘 Following" [ref=f1e154] [cursor=pointer]:
+                      - /url: /for_you/following
+                      - generic [ref=f1e157]:
+                        - img "팔로잉 하트 아이콘" [ref=f1e158]
+                        - generic [ref=f1e161]: Following
+                  - listitem [ref=f1e162]:
+                    - link "Behance 추천 아이콘 최고의 Behance" [ref=f1e163] [cursor=pointer]:
+                      - /url: /galleries/best-of-behance
+                      - generic [ref=f1e166]:
+                        - img "Behance 추천 아이콘" [ref=f1e167]
+                        - generic [ref=f1e170]: 최고의 Behance
+                  - listitem [ref=f1e171]:
+                    - link "그래픽 디자인" [ref=f1e172] [cursor=pointer]:
+                      - /url: /galleries/graphic-design
+                  - listitem [ref=f1e177]:
+                    - link "포토그래피" [ref=f1e178] [cursor=pointer]:
+                      - /url: /galleries/photography
+                  - listitem [ref=f1e183]:
+                    - link "일러스트레이션" [ref=f1e184] [cursor=pointer]:
+                      - /url: /galleries/illustration
+                  - listitem [ref=f1e189]:
+                    - link "3D Art" [ref=f1e190] [cursor=pointer]:
+                      - /url: /galleries/3d-art
+                  - listitem [ref=f1e195]:
+                    - link "UI/UX" [ref=f1e196] [cursor=pointer]:
+                      - /url: /galleries/ui-ux
+                  - listitem [ref=f1e201]:
+                    - link "모션" [ref=f1e202] [cursor=pointer]:
+                      - /url: /galleries/motion
+                  - listitem [ref=f1e207]:
+                    - link "건축" [ref=f1e208] [cursor=pointer]:
+                      - /url: /galleries/architecture
+                  - listitem [ref=f1e213]:
+                    - link "제품 디자인" [ref=f1e214] [cursor=pointer]:
+                      - /url: /galleries/product-design
+                  - listitem [ref=f1e219]:
+                    - link "패션" [ref=f1e220] [cursor=pointer]:
+                      - /url: /galleries/fashion
+                  - listitem [ref=f1e225]:
+                    - link "광고" [ref=f1e226] [cursor=pointer]:
+                      - /url: /galleries/advertising
+                  - listitem [ref=f1e231]:
+                    - link "미술" [ref=f1e232] [cursor=pointer]:
+                      - /url: /galleries/fine-arts
+                  - listitem [ref=f1e237]:
+                    - link "공예" [ref=f1e238] [cursor=pointer]:
+                      - /url: /galleries/crafts
+                  - listitem [ref=f1e243]:
+                    - link "게임 디자인" [ref=f1e244] [cursor=pointer]:
+                      - /url: /galleries/game-design
+                  - listitem [ref=f1e249]:
+                    - link "사운드" [ref=f1e250] [cursor=pointer]:
+                      - /url: /galleries/sound
+                  - listitem [ref=f1e255]:
+                    - link "Photoshop" [ref=f1e256] [cursor=pointer]:
+                      - /url: /galleries/photoshop
+                  - listitem [ref=f1e261]:
+                    - link "Lightroom" [ref=f1e262] [cursor=pointer]:
+                      - /url: /galleries/lightroom
+                  - listitem [ref=f1e267]:
+                    - link "Illustrator" [ref=f1e268] [cursor=pointer]:
+                      - /url: /galleries/illustrator
+                  - listitem [ref=f1e273]:
+                    - link "InDesign" [ref=f1e274] [cursor=pointer]:
+                      - /url: /galleries/indesign
+                  - listitem [ref=f1e279]:
+                    - link "Premiere Pro" [ref=f1e280] [cursor=pointer]:
+                      - /url: /galleries/premiere-pro
+                  - listitem [ref=f1e285]:
+                    - link "After Effects" [ref=f1e286] [cursor=pointer]:
+                      - /url: /galleries/after-effects
+                  - listitem [ref=f1e291]:
+                    - link "Stock" [ref=f1e292] [cursor=pointer]:
+                      - /url: /galleries/stock
+                  - listitem [ref=f1e297]:
+                    - link "Capture" [ref=f1e298] [cursor=pointer]:
+                      - /url: /galleries/capture
+                  - listitem [ref=f1e303]:
+                    - link "Substance 3D Designer" [ref=f1e304] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-designer
+                  - listitem [ref=f1e309]:
+                    - link "Substance 3D Painter" [ref=f1e310] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-painter
+                  - listitem [ref=f1e315]:
+                    - link "Substance 3D Sampler" [ref=f1e316] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-sampler
+                  - listitem [ref=f1e321]:
+                    - link "Substance 3D Stager" [ref=f1e322] [cursor=pointer]:
+                      - /url: /galleries/substance-3d-stager
+                  - listitem [ref=f1e327]:
+                    - link "Fresco" [ref=f1e328] [cursor=pointer]:
+                      - /url: /galleries/fresco
+              - button "항목을 왼쪽으로 하나씩 슬라이드" [ref=f1e333] [cursor=pointer]
+            - generic [ref=f1e336]:
+              - generic [ref=f1e337]:
+                - heading "추천 항목" [level=3] [ref=f1e338]
+                - button "피드 개인화" [ref=f1e340] [cursor=pointer]:
+                  - generic [ref=f1e341]:
+                    - img "리워드 스타 스파크 팁 아이콘" [ref=f1e343]
+                    - generic [ref=f1e347]: 피드 개인화
+              - feed "추천 피드" [ref=f1e349]:
+                - article [ref=f1e350]:
+                  - generic "Away" [ref=f1e353]:
+                    - generic [ref=f1e354]:
+                      - generic [ref=f1e355]:
+                        - generic [ref=f1e356]:
+                          - generic:
+                            - img "Away"
+                        - generic [ref=f1e358]:
+                          - link "프로젝트로의 링크 - Away" [ref=f1e359] [cursor=pointer]:
+                            - /url: /gallery/257042485/Away?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Away" [ref=f1e360] [cursor=pointer]:
+                            - /url: /gallery/257042485/Away?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Away
+                          - generic [ref=f1e362]:
+                            - generic [ref=f1e363] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e365] [cursor=pointer]
+                      - generic [ref=f1e373]:
+                        - link "Zim & Zou" [ref=f1e381] [cursor=pointer]:
+                          - /url: https://www.behance.net/zimandzou?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                        - generic [ref=f1e383]:
+                          - generic [aria-hidden] [ref=f1e387]: "259"
+                          - generic [ref=f1e388]: Away에 대해 259개 평가
+                          - generic [aria-hidden] [ref=f1e391]: 2천
+                          - generic [ref=f1e392]: Away에 대해 조회수 NaN회
+                - article [ref=f1e393]:
+                  - generic "Madeira Fanal III" [ref=f1e396]:
+                    - generic [ref=f1e397]:
+                      - generic [ref=f1e398]:
+                        - generic [ref=f1e399]:
+                          - generic:
+                            - img "Madeira Fanal III"
+                        - generic [ref=f1e401]:
+                          - link "프로젝트로의 링크 - Madeira Fanal III" [ref=f1e402] [cursor=pointer]:
+                            - /url: /gallery/237699757/Madeira-Fanal-III?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Madeira Fanal III" [ref=f1e403] [cursor=pointer]:
+                            - /url: /gallery/237699757/Madeira-Fanal-III?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Madeira Fanal III
+                          - generic [ref=f1e405]:
+                            - generic [ref=f1e406] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e408] [cursor=pointer]
+                      - generic [ref=f1e416]:
+                        - link "Alexander Schönberg" [ref=f1e424] [cursor=pointer]:
+                          - /url: https://www.behance.net/alexschoenberg?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                        - generic [ref=f1e426]:
+                          - generic [aria-hidden] [ref=f1e430]: "468"
+                          - generic [ref=f1e431]: Madeira Fanal III에 대해 468개 평가
+                          - generic [aria-hidden] [ref=f1e434]: 3.3천
+                          - generic [ref=f1e435]: Madeira Fanal III에 대해 조회수 NaN회
+                - article [ref=f1e436]:
+                  - generic "Internal Company Character for Hankook Tire&Technology" [ref=f1e439]:
+                    - generic [ref=f1e440]:
+                      - generic [ref=f1e441]:
+                        - generic [ref=f1e442]:
+                          - generic:
+                            - img "Internal Company Character for Hankook Tire&Technology"
+                        - generic [ref=f1e444]:
+                          - link "프로젝트로의 링크 - Internal Company Character for Hankook Tire&Technology" [ref=f1e445] [cursor=pointer]:
+                            - /url: /gallery/224532517/Internal-Company-Character-for-Hankook-Tire-Technology?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - Internal Company Character for Hankook Tire&Technology" [ref=f1e446] [cursor=pointer]:
+                            - /url: /gallery/224532517/Internal-Company-Character-for-Hankook-Tire-Technology?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: Internal Company Character for Hankook Tire&Technology
+                          - generic [ref=f1e448]:
+                            - generic [ref=f1e449] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e451] [cursor=pointer]
+                      - generic [ref=f1e459]:
+                        - button "여러 소유자" [ref=f1e465] [cursor=pointer]
+                        - generic [ref=f1e467]:
+                          - generic [aria-hidden] [ref=f1e471]: "266"
+                          - generic [ref=f1e472]: Internal Company Character for Hankook Tire&Technology에 대해 266개 평가
+                          - generic [aria-hidden] [ref=f1e475]: 3.6천
+                          - generic [ref=f1e476]: Internal Company Character for Hankook Tire&Technology에 대해 조회수 NaN회
+                - article [ref=f1e477]:
+                  - generic "Character Design [MG 새마을금고] MG블루원정대" [ref=f1e480]:
+                    - generic [ref=f1e481]:
+                      - generic [ref=f1e482]:
+                        - generic [ref=f1e483]:
+                          - generic:
+                            - img "Character Design [MG 새마을금고] MG블루원정대"
+                        - generic [ref=f1e485]:
+                          - link "프로젝트로의 링크 - Character Design [MG 새마을금고] MG블루원정대" [ref=f1e486] [cursor=pointer]:
+                            - /url: /gallery/153817339/Character-Design-MG-MG?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - Character Design [MG 새마을금고] MG블루원정대" [ref=f1e487] [cursor=pointer]:
+                            - /url: /gallery/153817339/Character-Design-MG-MG?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: Character Design [MG 새마을금고] MG블루원정대
+                          - generic [ref=f1e489]:
+                            - generic [ref=f1e490] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e492] [cursor=pointer]
+                      - generic [ref=f1e500]:
+                        - link "MASS C&G" [ref=f1e508] [cursor=pointer]:
+                          - /url: https://www.behance.net/masscg?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e510]:
+                          - generic [aria-hidden] [ref=f1e514]: "442"
+                          - generic [ref=f1e515]: Character Design [MG 새마을금고] MG블루원정대에 대해 442개 평가
+                          - generic [aria-hidden] [ref=f1e518]: 6.6천
+                          - generic [ref=f1e519]: Character Design [MG 새마을금고] MG블루원정대에 대해 조회수 NaN회
+                - article [ref=f1e520]:
+                  - generic "OWIS (오위스) 'juicy' MV" [ref=f1e523]:
+                    - generic [ref=f1e524]:
+                      - generic [ref=f1e525]:
+                        - generic [ref=f1e526]:
+                          - generic:
+                            - img "OWIS (오위스) 'juicy' MV"
+                        - generic [ref=f1e528]:
+                          - link "프로젝트로의 링크 - OWIS (오위스) 'juicy' MV" [ref=f1e529] [cursor=pointer]:
+                            - /url: /gallery/259107557/OWIS-()-juicy-MV?tracking_source=for_you_logged_in_feed_boosted&bid=341723
+                          - link "프로젝트로의 링크 - OWIS (오위스) 'juicy' MV" [ref=f1e530] [cursor=pointer]:
+                            - /url: /gallery/259107557/OWIS-()-juicy-MV?tracking_source=for_you_logged_in_feed_boosted
+                            - text: OWIS (오위스) 'juicy' MV
+                          - generic [ref=f1e531]: 홍보됨
+                      - generic [ref=f1e535]:
+                        - button "여러 소유자" [ref=f1e541] [cursor=pointer]
+                        - generic [ref=f1e543]:
+                          - generic [aria-hidden] [ref=f1e547]: "9"
+                          - generic [ref=f1e548]: OWIS (오위스) 'juicy' MV에 대해 9개 평가
+                          - generic [aria-hidden] [ref=f1e551]: "73"
+                          - generic [ref=f1e552]: OWIS (오위스) 'juicy' MV에 대해 조회수 73회
+                - article [ref=f1e553]:
+                  - generic "BOX TEST" [ref=f1e555]:
+                    - generic [ref=f1e556]:
+                      - generic [ref=f1e557]:
+                        - generic [ref=f1e558]:
+                          - generic:
+                            - img "BOX TEST"
+                        - generic [ref=f1e560]:
+                          - group "다음에서 추천됨" [ref=f1e562]:
+                            - link "3D 모션" [ref=f1e564] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/3d-art/3d-motion
+                              - img "3D 모션" [ref=f1e565]
+                            - link "Premiere Pro" [ref=f1e567] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/Premiere-Pro
+                              - img "Premiere Pro" [ref=f1e568]
+                          - link "프로젝트로의 링크 - BOX TEST" [ref=f1e569] [cursor=pointer]:
+                            - /url: /gallery/174357709/BOX-TEST?tracking_source=for_you_logged_in_feed_featured_adobe_gallery
+                          - link "프로젝트로의 링크 - BOX TEST" [ref=f1e570] [cursor=pointer]:
+                            - /url: /gallery/174357709/BOX-TEST?tracking_source=for_you_logged_in_feed_featured_adobe_gallery
+                            - text: BOX TEST
+                      - generic [ref=f1e571]:
+                        - link "Box out" [ref=f1e579] [cursor=pointer]:
+                          - /url: https://www.behance.net/4d86d31c?tracking_source=for_you_logged_in_feed_featured_adobe_gallery
+                        - generic [ref=f1e581]:
+                          - generic [aria-hidden] [ref=f1e585]: 2.3천
+                          - generic [ref=f1e586]: BOX TEST에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=f1e589]: 2만
+                          - generic [ref=f1e590]: BOX TEST에 대해 조회수 NaN회
+                - article [ref=f1e591]:
+                  - generic "Blender Character Creation Process" [ref=f1e594]:
+                    - generic [ref=f1e595]:
+                      - generic [ref=f1e596]:
+                        - generic [ref=f1e597]:
+                          - generic:
+                            - img "Blender Character Creation Process"
+                        - generic [ref=f1e599]:
+                          - link "프로젝트로의 링크 - Blender Character Creation Process" [ref=f1e600] [cursor=pointer]:
+                            - /url: /gallery/210200555/Blender-Character-Creation-Process?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - Blender Character Creation Process" [ref=f1e601] [cursor=pointer]:
+                            - /url: /gallery/210200555/Blender-Character-Creation-Process?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: Blender Character Creation Process
+                          - generic [ref=f1e603]:
+                            - generic [ref=f1e604] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e606] [cursor=pointer]
+                      - generic [ref=f1e614]:
+                        - link "yuna Shin" [ref=f1e622] [cursor=pointer]:
+                          - /url: https://www.behance.net/youandiii?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e624]:
+                          - generic [aria-hidden] [ref=f1e628]: "257"
+                          - generic [ref=f1e629]: Blender Character Creation Process에 대해 257개 평가
+                          - generic [aria-hidden] [ref=f1e632]: 2.1천
+                          - generic [ref=f1e633]: Blender Character Creation Process에 대해 조회수 NaN회
+                - article [ref=f1e634]:
+                  - generic "AI Agent Builder Platform | SaaS Dashboard UI/UX Design" [ref=f1e637]:
+                    - generic [ref=f1e638]:
+                      - generic [ref=f1e639]:
+                        - generic [ref=f1e640]:
+                          - generic:
+                            - img "AI Agent Builder Platform | SaaS Dashboard UI/UX Design"
+                        - generic [ref=f1e642]:
+                          - link "프로젝트로의 링크 - AI Agent Builder Platform | SaaS Dashboard UI/UX Design" [ref=f1e643] [cursor=pointer]:
+                            - /url: /gallery/256189919/AI-Agent-Builder-Platform-SaaS-Dashboard-UIUX-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - AI Agent Builder Platform | SaaS Dashboard UI/UX Design" [ref=f1e644] [cursor=pointer]:
+                            - /url: /gallery/256189919/AI-Agent-Builder-Platform-SaaS-Dashboard-UIUX-Design?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: AI Agent Builder Platform | SaaS Dashboard UI/UX Design
+                          - generic [ref=f1e646]:
+                            - generic [ref=f1e647] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e649] [cursor=pointer]
+                      - generic [ref=f1e657]:
+                        - button "여러 소유자" [ref=f1e663] [cursor=pointer]
+                        - generic [ref=f1e665]:
+                          - generic [aria-hidden] [ref=f1e669]: "363"
+                          - generic [ref=f1e670]: AI Agent Builder Platform | SaaS Dashboard UI/UX Design에 대해 363개 평가
+                          - generic [aria-hidden] [ref=f1e673]: 4.3천
+                          - generic [ref=f1e674]: AI Agent Builder Platform | SaaS Dashboard UI/UX Design에 대해 조회수 NaN회
+                - article [ref=f1e675]:
+                  - generic "\"Autumn Mood\" II Hamburger Stadtpark" [ref=f1e678]:
+                    - generic [ref=f1e679]:
+                      - generic [ref=f1e680]:
+                        - generic [ref=f1e681]:
+                          - generic:
+                            - img "\"Autumn Mood\" II Hamburger Stadtpark"
+                        - generic [ref=f1e683]:
+                          - link "프로젝트로의 링크 - \"Autumn Mood\" II Hamburger Stadtpark" [ref=f1e684] [cursor=pointer]:
+                            - /url: /gallery/258919863/Autumn-Mood-II-Hamburger-Stadtpark?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - \"Autumn Mood\" II Hamburger Stadtpark" [ref=f1e685] [cursor=pointer]:
+                            - /url: /gallery/258919863/Autumn-Mood-II-Hamburger-Stadtpark?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: "\"Autumn Mood\" II Hamburger Stadtpark"
+                          - generic [ref=f1e687]:
+                            - generic [ref=f1e688] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e690] [cursor=pointer]
+                      - generic [ref=f1e698]:
+                        - link "Alexander Schönberg" [ref=f1e706] [cursor=pointer]:
+                          - /url: https://www.behance.net/alexschoenberg?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                        - generic [ref=f1e708]:
+                          - generic [aria-hidden] [ref=f1e712]: "109"
+                          - generic [ref=f1e713]: "\"Autumn Mood\" II Hamburger Stadtpark에 대해 109개 평가"
+                          - generic [aria-hidden] [ref=f1e716]: "654"
+                          - generic [ref=f1e717]: "\"Autumn Mood\" II Hamburger Stadtpark에 대해 조회수 654회"
+                - article [ref=f1e718]:
+                  - region "가장 중요한 부분에서 최고의 성과를 올리세요." [ref=f1e721]:
+                    - link "가장 중요한 부분에서 최고의 성과를 올리세요." [ref=f1e722] [cursor=pointer]:
+                      - /url: /pro?comparisonmodal=true&promoid=L3XTTJT4&trackingSource=for_you_logged_in_feed_ad
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - generic:
+                                  - generic "PRO"
+                              - heading "가장 중요한 부분에서 최고의 성과를 올리세요." [level=3]
+                              - link "지금 구매" [ref=f1e723] [cursor=pointer]:
+                                - /url: /pro?comparisonmodal=true&promoid=L3XTTJT4&trackingSource=for_you_logged_in_feed_ad
+                        - generic: Behance Pro로 더 효율적으로 작업
+                - article [ref=f1e724]:
+                  - generic "STUBS" [ref=f1e727]:
+                    - generic [ref=f1e728]:
+                      - generic [ref=f1e729]:
+                        - generic [ref=f1e730]:
+                          - generic:
+                            - img "STUBS"
+                        - generic [ref=f1e732]:
+                          - link "프로젝트로의 링크 - STUBS" [ref=f1e733] [cursor=pointer]:
+                            - /url: /gallery/257074727/STUBS?tracking_source=for_you_logged_in_feed_boosted&bid=341719
+                          - link "프로젝트로의 링크 - STUBS" [ref=f1e734] [cursor=pointer]:
+                            - /url: /gallery/257074727/STUBS?tracking_source=for_you_logged_in_feed_boosted
+                            - text: STUBS
+                          - generic [ref=f1e735]: 홍보됨
+                      - generic [ref=f1e739]:
+                        - button "여러 소유자" [ref=f1e745] [cursor=pointer]
+                        - generic [ref=f1e747]:
+                          - generic [aria-hidden] [ref=f1e751]: "100"
+                          - generic [ref=f1e752]: STUBS에 대해 100개 평가
+                          - generic [aria-hidden] [ref=f1e755]: "799"
+                          - generic [ref=f1e756]: STUBS에 대해 조회수 799회
+                - article [ref=f1e757]:
+                  - generic "Belix" [ref=f1e760]:
+                    - generic [ref=f1e761]:
+                      - generic [ref=f1e762]:
+                        - generic [ref=f1e763]:
+                          - generic:
+                            - img "Belix"
+                        - generic [ref=f1e765]:
+                          - link "프로젝트로의 링크 - Belix" [ref=f1e766] [cursor=pointer]:
+                            - /url: /gallery/225663267/Belix?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - Belix" [ref=f1e767] [cursor=pointer]:
+                            - /url: /gallery/225663267/Belix?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: Belix
+                          - generic [ref=f1e769]:
+                            - generic [ref=f1e770] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e772] [cursor=pointer]
+                      - generic [ref=f1e780]:
+                        - link "LANIBLUE 라니블루" [ref=f1e788] [cursor=pointer]:
+                          - /url: https://www.behance.net/laniblue?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e790]:
+                          - generic [aria-hidden] [ref=f1e794]: "355"
+                          - generic [ref=f1e795]: Belix에 대해 355개 평가
+                          - generic [aria-hidden] [ref=f1e798]: 3.7천
+                          - generic [ref=f1e799]: Belix에 대해 조회수 NaN회
+                - article [ref=f1e800]:
+                  - generic "NutriRecipes Food — Mobile App UX UI Design" [ref=f1e802]:
+                    - generic [ref=f1e803]:
+                      - generic [ref=f1e804]:
+                        - generic [ref=f1e805]:
+                          - generic:
+                            - img "NutriRecipes Food — Mobile App UX UI Design"
+                        - generic [ref=f1e807]:
+                          - group "다음에서 추천됨" [ref=f1e809]:
+                            - link "UI/UX" [ref=f1e811] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=f1e812]
+                          - link "프로젝트로의 링크 - NutriRecipes Food — Mobile App UX UI Design" [ref=f1e813] [cursor=pointer]:
+                            - /url: /gallery/247353771/NutriRecipes-Food-Mobile-App-UX-UI-Design?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - NutriRecipes Food — Mobile App UX UI Design" [ref=f1e814] [cursor=pointer]:
+                            - /url: /gallery/247353771/NutriRecipes-Food-Mobile-App-UX-UI-Design?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: NutriRecipes Food — Mobile App UX UI Design
+                      - generic [ref=f1e815]:
+                        - button "여러 소유자" [ref=f1e821] [cursor=pointer]
+                        - generic [ref=f1e823]:
+                          - generic [aria-hidden] [ref=f1e827]: 2천
+                          - generic [ref=f1e828]: NutriRecipes Food — Mobile App UX UI Design에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=f1e831]: 2.2만
+                          - generic [ref=f1e832]: NutriRecipes Food — Mobile App UX UI Design에 대해 조회수 NaN회
+                - article [ref=f1e833]:
+                  - generic "BREAD_animal" [ref=f1e836]:
+                    - generic [ref=f1e837]:
+                      - generic [ref=f1e838]:
+                        - generic [ref=f1e839]:
+                          - generic:
+                            - img "BREAD_animal"
+                        - generic [ref=f1e841]:
+                          - link "프로젝트로의 링크 - BREAD_animal" [ref=f1e842] [cursor=pointer]:
+                            - /url: /gallery/168587779/BREAD_animal?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - BREAD_animal" [ref=f1e843] [cursor=pointer]:
+                            - /url: /gallery/168587779/BREAD_animal?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: BREAD_animal
+                          - generic [ref=f1e845]:
+                            - generic [ref=f1e846] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e848] [cursor=pointer]
+                      - generic [ref=f1e856]:
+                        - link "STUDIO OKK" [ref=f1e864] [cursor=pointer]:
+                          - /url: https://www.behance.net/OKK__EVERYTHING?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e866]:
+                          - generic [aria-hidden] [ref=f1e870]: "108"
+                          - generic [ref=f1e871]: BREAD_animal에 대해 108개 평가
+                          - generic [aria-hidden] [ref=f1e874]: 1.9천
+                          - generic [ref=f1e875]: BREAD_animal에 대해 조회수 NaN회
+                - article [ref=f1e876]:
+                  - generic "팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design" [ref=f1e879]:
+                    - generic [ref=f1e880]:
+                      - generic [ref=f1e881]:
+                        - generic [ref=f1e882]:
+                          - generic:
+                            - img "팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design"
+                        - generic [ref=f1e884]:
+                          - link "프로젝트로의 링크 - 팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design" [ref=f1e885] [cursor=pointer]:
+                            - /url: /gallery/257940449/-Chuppang-Character-Design?tracking_source=for_you_logged_in_feed_recommended_amp
+                          - link "프로젝트로의 링크 - 팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design" [ref=f1e886] [cursor=pointer]:
+                            - /url: /gallery/257940449/-Chuppang-Character-Design?tracking_source=for_you_logged_in_feed_recommended_amp
+                            - text: 팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design
+                          - generic [ref=f1e888]:
+                            - generic: Behance의 새로운 기능
+                            - generic [ref=f1e889] [cursor=pointer]
+                      - generic [ref=f1e897]:
+                        - link "정 지민" [ref=f1e905] [cursor=pointer]:
+                          - /url: https://www.behance.net/cartooneat1644?tracking_source=for_you_logged_in_feed_recommended_amp
+                        - generic [ref=f1e907]:
+                          - generic [aria-hidden] [ref=f1e911]: "4"
+                          - generic [ref=f1e912]: 팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design에 대해 4개 평가
+                          - generic [aria-hidden] [ref=f1e915]: "94"
+                          - generic [ref=f1e916]: 팬시&문구 츄빵 캐릭터 디자인 Chuppang Character Design에 대해 조회수 94회
+                - article [ref=f1e917]:
+                  - generic "GART_Syria" [ref=f1e920]:
+                    - generic [ref=f1e921]:
+                      - generic [ref=f1e922]:
+                        - generic [ref=f1e923]:
+                          - generic:
+                            - img "GART_Syria"
+                        - generic [ref=f1e925]:
+                          - link "프로젝트로의 링크 - GART_Syria" [ref=f1e926] [cursor=pointer]:
+                            - /url: /gallery/236388525/GART_Syria?tracking_source=for_you_logged_in_feed_boosted&bid=341675
+                          - link "프로젝트로의 링크 - GART_Syria" [ref=f1e927] [cursor=pointer]:
+                            - /url: /gallery/236388525/GART_Syria?tracking_source=for_you_logged_in_feed_boosted
+                            - text: GART_Syria
+                          - generic [ref=f1e928]: 홍보됨
+                      - generic [ref=f1e932]:
+                        - generic [ref=f1e935]:
+                          - link "Osama Homs" [ref=f1e940] [cursor=pointer]:
+                            - /url: https://www.behance.net/osama7?tracking_source=for_you_logged_in_feed_boosted
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=f1e944]: Pro
+                        - generic [ref=f1e946]:
+                          - generic [aria-hidden] [ref=f1e950]: "265"
+                          - generic [ref=f1e951]: GART_Syria에 대해 265개 평가
+                          - generic [aria-hidden] [ref=f1e954]: 1.3천
+                          - generic [ref=f1e955]: GART_Syria에 대해 조회수 NaN회
+                - article [ref=f1e956]:
+                  - generic "Digital Agency | Branding Website UI/UX" [ref=f1e959]:
+                    - generic [ref=f1e960]:
+                      - generic [ref=f1e961]:
+                        - generic [ref=f1e962]:
+                          - generic:
+                            - img "Digital Agency | Branding Website UI/UX"
+                        - generic [ref=f1e964]:
+                          - link "프로젝트로의 링크 - Digital Agency | Branding Website UI/UX" [ref=f1e965] [cursor=pointer]:
+                            - /url: /gallery/248253239/Digital-Agency-Branding-Website-UIUX?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - Digital Agency | Branding Website UI/UX" [ref=f1e966] [cursor=pointer]:
+                            - /url: /gallery/248253239/Digital-Agency-Branding-Website-UIUX?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: Digital Agency | Branding Website UI/UX
+                          - generic [ref=f1e968]:
+                            - generic [ref=f1e969] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e971] [cursor=pointer]
+                      - generic [ref=f1e979]:
+                        - button "여러 소유자" [ref=f1e985] [cursor=pointer]
+                        - generic [ref=f1e987]:
+                          - generic [aria-hidden] [ref=f1e991]: "125"
+                          - generic [ref=f1e992]: Digital Agency | Branding Website UI/UX에 대해 125개 평가
+                          - generic [aria-hidden] [ref=f1e995]: 1.3천
+                          - generic [ref=f1e996]: Digital Agency | Branding Website UI/UX에 대해 조회수 NaN회
+                - article [ref=f1e997]:
+                  - generic "City Tour" [ref=f1e999]:
+                    - generic [ref=f1e1000]:
+                      - generic [ref=f1e1001]:
+                        - generic [ref=f1e1002]:
+                          - generic:
+                            - img "City Tour"
+                          - generic [ref=f1e1004]: 신규
+                        - generic [ref=f1e1005]:
+                          - link "프로젝트로의 링크 - City Tour" [ref=f1e1006] [cursor=pointer]:
+                            - /url: /gallery/259253195/City-Tour?tracking_source=for_you_logged_in_feed_published
+                          - link "프로젝트로의 링크 - City Tour" [ref=f1e1007] [cursor=pointer]:
+                            - /url: /gallery/259253195/City-Tour?tracking_source=for_you_logged_in_feed_published
+                            - text: City Tour
+                      - generic [ref=f1e1008]:
+                        - link "Fonzy Nils" [ref=f1e1016] [cursor=pointer]:
+                          - /url: https://www.behance.net/Fonzynils?tracking_source=for_you_logged_in_feed_published
+                        - generic [ref=f1e1018]:
+                          - generic [aria-hidden] [ref=f1e1022]: "7"
+                          - generic [ref=f1e1023]: City Tour에 대해 7개 평가
+                          - generic [aria-hidden] [ref=f1e1026]: "25"
+                          - generic [ref=f1e1027]: City Tour에 대해 조회수 25회
+                - article [ref=f1e1028]:
+                  - generic "Snow White redraw" [ref=f1e1030]:
+                    - generic [ref=f1e1031]:
+                      - generic [ref=f1e1032]:
+                        - generic [ref=f1e1033]:
+                          - generic:
+                            - img "Snow White redraw"
+                        - generic [ref=f1e1035]:
+                          - group "다음에서 추천됨" [ref=f1e1037]:
+                            - link "일러스트레이션" [ref=f1e1039] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/illustration/illustration
+                              - img "일러스트레이션" [ref=f1e1040]
+                          - link "프로젝트로의 링크 - Snow White redraw" [ref=f1e1041] [cursor=pointer]:
+                            - /url: /gallery/252372931/Snow-White-redraw?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - Snow White redraw" [ref=f1e1042] [cursor=pointer]:
+                            - /url: /gallery/252372931/Snow-White-redraw?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: Snow White redraw
+                      - generic [ref=f1e1043]:
+                        - link "Yingzhu Xue" [ref=f1e1051] [cursor=pointer]:
+                          - /url: https://www.behance.net/guixiaode?tracking_source=for_you_logged_in_feed_featured_curated_category
+                        - generic [ref=f1e1053]:
+                          - generic [aria-hidden] [ref=f1e1057]: 2.7천
+                          - generic [ref=f1e1058]: Snow White redraw에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=f1e1061]: 1.8만
+                          - generic [ref=f1e1062]: Snow White redraw에 대해 조회수 NaN회
+                - article [ref=f1e1063]:
+                  - generic "CROXER" [ref=f1e1066]:
+                    - generic [ref=f1e1067]:
+                      - generic [ref=f1e1068]:
+                        - generic [ref=f1e1069]:
+                          - generic:
+                            - img "CROXER"
+                        - generic [ref=f1e1071]:
+                          - link "프로젝트로의 링크 - CROXER" [ref=f1e1072] [cursor=pointer]:
+                            - /url: /gallery/257551531/CROXER?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - CROXER" [ref=f1e1073] [cursor=pointer]:
+                            - /url: /gallery/257551531/CROXER?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: CROXER
+                          - generic [ref=f1e1075]:
+                            - generic: Behance의 새로운 기능
+                            - generic [ref=f1e1076] [cursor=pointer]
+                      - generic [ref=f1e1084]:
+                        - button "여러 소유자" [ref=f1e1090] [cursor=pointer]
+                        - generic [ref=f1e1092]:
+                          - generic [aria-hidden] [ref=f1e1096]: "5"
+                          - generic [ref=f1e1097]: CROXER에 대해 5개 평가
+                          - generic [aria-hidden] [ref=f1e1100]: "81"
+                          - generic [ref=f1e1101]: CROXER에 대해 조회수 81회
+                - article [ref=f1e1102]:
+                  - generic "두루몽술 브랜딩/패키지 디자인" [ref=f1e1105]:
+                    - generic [ref=f1e1106]:
+                      - generic [ref=f1e1107]:
+                        - generic [ref=f1e1108]:
+                          - generic:
+                            - img "두루몽술 브랜딩/패키지 디자인"
+                        - generic [ref=f1e1110]:
+                          - link "프로젝트로의 링크 - 두루몽술 브랜딩/패키지 디자인" [ref=f1e1111] [cursor=pointer]:
+                            - /url: /gallery/187137979/_?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - 두루몽술 브랜딩/패키지 디자인" [ref=f1e1112] [cursor=pointer]:
+                            - /url: /gallery/187137979/_?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: 두루몽술 브랜딩/패키지 디자인
+                          - generic [ref=f1e1114]:
+                            - generic [ref=f1e1115] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e1117] [cursor=pointer]
+                      - generic [ref=f1e1125]:
+                        - link "홍 유진" [ref=f1e1133] [cursor=pointer]:
+                          - /url: https://www.behance.net/92c3c7fd?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e1135]:
+                          - generic [aria-hidden] [ref=f1e1139]: "145"
+                          - generic [ref=f1e1140]: 두루몽술 브랜딩/패키지 디자인에 대해 145개 평가
+                          - generic [aria-hidden] [ref=f1e1143]: 7.6천
+                          - generic [ref=f1e1144]: 두루몽술 브랜딩/패키지 디자인에 대해 조회수 NaN회
+                - article [ref=f1e1145]:
+                  - generic "HOKA · Rocket X3" [ref=f1e1148]:
+                    - generic [ref=f1e1149]:
+                      - generic [ref=f1e1150]:
+                        - generic [ref=f1e1151]:
+                          - generic:
+                            - img "HOKA · Rocket X3"
+                        - generic [ref=f1e1153]:
+                          - link "프로젝트로의 링크 - HOKA · Rocket X3" [ref=f1e1154] [cursor=pointer]:
+                            - /url: /gallery/230429365/HOKA-Rocket-X3?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - HOKA · Rocket X3" [ref=f1e1155] [cursor=pointer]:
+                            - /url: /gallery/230429365/HOKA-Rocket-X3?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: HOKA · Rocket X3
+                          - generic [ref=f1e1157]:
+                            - generic [ref=f1e1158] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e1160] [cursor=pointer]
+                      - generic [ref=f1e1168]:
+                        - link "Setta Studio" [ref=f1e1176] [cursor=pointer]:
+                          - /url: https://www.behance.net/setta_studio?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                        - generic [ref=f1e1178]:
+                          - generic [aria-hidden] [ref=f1e1182]: "259"
+                          - generic [ref=f1e1183]: HOKA · Rocket X3에 대해 259개 평가
+                          - generic [aria-hidden] [ref=f1e1186]: 5.5천
+                          - generic [ref=f1e1187]: HOKA · Rocket X3에 대해 조회수 NaN회
+                - article [ref=f1e1188]:
+                  - generic "LEEJIHYE 이지혜 포트폴리오" [ref=f1e1191]:
+                    - generic [ref=f1e1192]:
+                      - generic [ref=f1e1193]:
+                        - generic [ref=f1e1194]:
+                          - generic:
+                            - img "LEEJIHYE 이지혜 포트폴리오"
+                          - 'link "무료로 제공되는 97fb003b LEEJIHYE 이지혜 포트폴리오의 자산 다운로드 사용 가능한 수: 1" [ref=f1e1201] [cursor=pointer]':
+                            - /url: /asset/44127/LEEJIHYE
+                            - generic [ref=f1e1204]: "1"
+                        - generic [ref=f1e1205]:
+                          - link "프로젝트로의 링크 - LEEJIHYE 이지혜 포트폴리오" [ref=f1e1206] [cursor=pointer]:
+                            - /url: /gallery/159146415/LEEJIHYE-?tracking_source=for_you_logged_in_feed_recommended_tag
+                          - link "프로젝트로의 링크 - LEEJIHYE 이지혜 포트폴리오" [ref=f1e1207] [cursor=pointer]:
+                            - /url: /gallery/159146415/LEEJIHYE-?tracking_source=for_you_logged_in_feed_recommended_tag
+                            - text: LEEJIHYE 이지혜 포트폴리오
+                          - generic [ref=f1e1209]:
+                            - generic [ref=f1e1210] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e1212] [cursor=pointer]
+                      - generic [ref=f1e1220]:
+                        - link "이 지혜" [ref=f1e1228] [cursor=pointer]:
+                          - /url: https://www.behance.net/97fb003b?tracking_source=for_you_logged_in_feed_recommended_tag
+                        - generic [ref=f1e1230]:
+                          - generic [aria-hidden] [ref=f1e1234]: "84"
+                          - generic [ref=f1e1235]: LEEJIHYE 이지혜 포트폴리오에 대해 84개 평가
+                          - generic [aria-hidden] [ref=f1e1238]: 7.8천
+                          - generic [ref=f1e1239]: LEEJIHYE 이지혜 포트폴리오에 대해 조회수 NaN회
+                - article [ref=f1e1240]:
+                  - generic "PIENINSKÝ in autumn I | 2026" [ref=f1e1243]:
+                    - generic [ref=f1e1244]:
+                      - generic [ref=f1e1245]:
+                        - generic [ref=f1e1246]:
+                          - generic:
+                            - img "PIENINSKÝ in autumn I | 2026"
+                        - generic [ref=f1e1248]:
+                          - link "프로젝트로의 링크 - PIENINSKÝ in autumn I | 2026" [ref=f1e1249] [cursor=pointer]:
+                            - /url: /gallery/258517853/PIENINSKY-in-autumn-I-2026?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                          - link "프로젝트로의 링크 - PIENINSKÝ in autumn I | 2026" [ref=f1e1250] [cursor=pointer]:
+                            - /url: /gallery/258517853/PIENINSKY-in-autumn-I-2026?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                            - text: PIENINSKÝ in autumn I | 2026
+                          - generic [ref=f1e1252]:
+                            - generic [ref=f1e1253] [cursor=pointer]: 추천 항목
+                            - generic [ref=f1e1255] [cursor=pointer]
+                      - generic [ref=f1e1263]:
+                        - link "Maxime Lee" [ref=f1e1271] [cursor=pointer]:
+                          - /url: https://www.behance.net/maximelee?tracking_source=for_you_logged_in_feed_recommended_similar_user
+                        - generic [ref=f1e1273]:
+                          - generic [aria-hidden] [ref=f1e1277]: "68"
+                          - generic [ref=f1e1278]: PIENINSKÝ in autumn I | 2026에 대해 68개 평가
+                          - generic [aria-hidden] [ref=f1e1281]: "234"
+                          - generic [ref=f1e1282]: PIENINSKÝ in autumn I | 2026에 대해 조회수 234회
+                - article [ref=f1e1283]:
+                  - generic "AgroPulse | AI Automation | Orbix Studio | Illustration" [ref=f1e1285]:
+                    - generic [ref=f1e1286]:
+                      - generic [ref=f1e1287]:
+                        - generic [ref=f1e1288]:
+                          - generic:
+                            - img "AgroPulse | AI Automation | Orbix Studio | Illustration"
+                        - generic [ref=f1e1290]:
+                          - group "다음에서 추천됨" [ref=f1e1292]:
+                            - link "UI/UX" [ref=f1e1294] [cursor=pointer]:
+                              - /url: https://www.behance.net/galleries/ui-ux/ui-ux
+                              - img "UI/UX" [ref=f1e1295]
+                          - link "프로젝트로의 링크 - AgroPulse | AI Automation | Orbix Studio | Illustration" [ref=f1e1296] [cursor=pointer]:
+                            - /url: /gallery/243842135/AgroPulse-AI-Automation-Orbix-Studio-Illustration?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - link "프로젝트로의 링크 - AgroPulse | AI Automation | Orbix Studio | Illustration" [ref=f1e1297] [cursor=pointer]:
+                            - /url: /gallery/243842135/AgroPulse-AI-Automation-Orbix-Studio-Illustration?tracking_source=for_you_logged_in_feed_featured_curated_category
+                            - text: AgroPulse | AI Automation | Orbix Studio | Illustration
+                      - generic [ref=f1e1298]:
+                        - generic [ref=f1e1301]:
+                          - link "Orbix Studio UI/UX Agency" [ref=f1e1306] [cursor=pointer]:
+                            - /url: https://www.behance.net/orbixstudiollc?tracking_source=for_you_logged_in_feed_featured_curated_category
+                          - button "Pro 멤버십 배지. Behance PRO에 대해 자세히 알아보세요." [ref=f1e1310]: Pro
+                        - generic [ref=f1e1312]:
+                          - generic [aria-hidden] [ref=f1e1316]: 2천
+                          - generic [ref=f1e1317]: AgroPulse | AI Automation | Orbix Studio | Illustration에 대해 NaN개 평가
+                          - generic [aria-hidden] [ref=f1e1320]: 2.2만
+                          - generic [ref=f1e1321]: AgroPulse | AI Automation | Orbix Studio | Illustration에 대해 조회수 NaN회
+                - article [ref=f1e1322]:
+                  - generic [ref=f1e1324]:
+                    - generic [ref=f1e1325]:
+                      - generic [ref=f1e1326]:
+                        - generic [ref=f1e1328]:
+                          - link [ref=f1e1329] [cursor=pointer]:
+                            - /url: https://www.behance.net/aerankang
+                            - img "Aeran kang 님의 프로필" [ref=f1e1330]
+                          - generic [ref=f1e1331]: Pro
+                        - generic [ref=f1e1334]: 지금 Pro로 업그레이드
+                      - generic [ref=f1e1335]: 고급 분석, 0% 플랫폼 수수료 및 다양한 기능을 통해 크리에이티브 경력을 쌓고 더 많은 사람들이 내 작품을 볼 수 있도록 하세요.
+                      - button "지금 구매" [ref=f1e1336] [cursor=pointer]
+                    - generic [ref=f1e1338]:
+                      - button "항목을 왼쪽으로 슬라이드" [ref=f1e1339] [cursor=pointer]
+                      - list [ref=f1e1343]:
+                        - listitem [ref=f1e1344]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=f1e1345] [cursor=pointer]:
+                            - /url: /pro
+                            - img "최고의 작품을 강조하고 적시에 사람들의 시선을 한 눈에 사로잡으세요." [ref=f1e1346]
+                            - generic [ref=f1e1351]:
+                              - generic [ref=f1e1352]: 프로젝트 부스트
+                              - generic [ref=f1e1353]: 최고의 작품을 강조하고 적시에 사람들의 시선을 한 눈에 사로잡으세요.
+                        - listitem [ref=f1e1354]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=f1e1355] [cursor=pointer]:
+                            - /url: /pro
+                            - img "대상자를 더 효과적으로 이해하세요. 누가 내 작업과 상호 작용하고, 가장 많이 사용하는 검색어가 무엇인지 등을 확인하세요." [ref=f1e1356]
+                            - generic [ref=f1e1357]:
+                              - img "AnalyticsGraph" [ref=f1e1359]
+                              - generic [ref=f1e1371]:
+                                - generic [ref=f1e1372]: 고급 분석
+                                - generic [ref=f1e1373]: 대상자를 더 효과적으로 이해하세요. 누가 내 작업과 상호 작용하고, 가장 많이 사용하는 검색어가 무엇인지 등을 확인하세요.
+                        - listitem [ref=f1e1374]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=f1e1375] [cursor=pointer]:
+                            - /url: /pro
+                            - img "Behance에서 자산 판매, 프리랜서 채용 거래 및 구독을 통해 더 많은 수익을 창출하세요." [ref=f1e1376]
+                            - generic [ref=f1e1377]:
+                              - img "priceTag" [ref=f1e1379]
+                              - generic [ref=f1e1386]:
+                                - generic [ref=f1e1387]: 플랫폼 수수료 0%
+                                - generic [ref=f1e1388]: Behance에서 자산 판매, 프리랜서 채용 거래 및 구독을 통해 더 많은 수익을 창출하세요.
+                        - listitem [ref=f1e1389]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=f1e1390] [cursor=pointer]:
+                            - /url: /pro
+                            - img "Behance 프로필과 동기화된 나만의 맞춤형 Portfolio 웹 사이트에서 작품을 선보이세요." [ref=f1e1391]
+                            - generic [ref=f1e1392]:
+                              - img "MouseClick" [ref=f1e1394]
+                              - generic [ref=f1e1404]:
+                                - generic [ref=f1e1405]: Adobe Portfolio
+                                - generic [ref=f1e1406]: Behance 프로필과 동기화된 나만의 맞춤형 Portfolio 웹 사이트에서 작품을 선보이세요.
+                        - listitem [ref=f1e1407]:
+                          - link "Behance Pro에 대해 자세히 알아보기" [ref=f1e1408] [cursor=pointer]:
+                            - /url: /pro
+                            - img "내 프로젝트를 조회하는 사람들을 더욱 효과적으로 제어할 수 있으며 크리에이티브 경력을 알리고 성장시키는 데 도움이 되는 더 많은 기능을 이용할 수 있습니다." [ref=f1e1409]
+                            - generic [ref=f1e1410]:
+                              - img "CalendarTime" [ref=f1e1412]
+                              - generic [ref=f1e1421]:
+                                - generic [ref=f1e1422]: Behance에서 돋보이기
+                                - generic [ref=f1e1423]: 내 프로젝트를 조회하는 사람들을 더욱 효과적으로 제어할 수 있으며 크리에이티브 경력을 알리고 성장시키는 데 도움이 되는 더 많은 기능을 이용할 수 있습니다.
+      - contentinfo "기본" [ref=f1e1424]:
+        - generic [ref=f1e1425]:
+          - link "메인 콘텐츠로 이동" [ref=f1e1426] [cursor=pointer]:
+            - /url: javascript:void(0)
+          - button "Behance 추가 정보" [ref=f1e1430] [cursor=pointer]
+          - 'button "현재 선택된 언어: 한국어" [ref=f1e1434] [cursor=pointer]':
+            - generic [ref=f1e1439]: 한국어
+          - list [ref=f1e1441]:
+            - listitem [ref=f1e1442] [cursor=pointer]:
+              - link [ref=f1e1443]:
+                - /url: /pro?tracking_source=footer_pro_marketing_page_for_you
+                - paragraph [ref=f1e1444]: Behance Pro 사용해 보기
+          - list [ref=f1e1446]:
+            - listitem [ref=f1e1447]:
+              - link [ref=f1e1448] [cursor=pointer]:
+                - /url: https://www.adobe.com/legal/terms.html
+                - paragraph [ref=f1e1449]: 사용약관
+            - listitem [ref=f1e1450]:
+              - link [ref=f1e1451] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy.html
+                - paragraph [ref=f1e1452]: 개인정보
+            - listitem [ref=f1e1453]:
+              - link [ref=f1e1454] [cursor=pointer]:
+                - /url: /misc/community?tracking_source=footer_infinity_for_you
+                - paragraph [ref=f1e1455]: 커뮤니티
+            - listitem [ref=f1e1456]:
+              - link [ref=f1e1457] [cursor=pointer]:
+                - /url: https://help.behance.net/
+                - paragraph [ref=f1e1458]: 도움말
+            - listitem [ref=f1e1459]:
+              - button "쿠키 환경 설정" [ref=f1e1460] [cursor=pointer]
+            - listitem [ref=f1e1461]:
+              - link [ref=f1e1462] [cursor=pointer]:
+                - /url: https://www.adobe.com/privacy/us-rights.html
+                - paragraph [ref=f1e1463]: 내 개인 정보를 판매하거나 공유하지 말 것
+          - generic [ref=f1e1464]:
+            - link "adobe.com으로 이동" [ref=f1e1467] [cursor=pointer]:
+              - /url: https://www.adobe.com?promoid=RYGDMYVW
+            - generic:
+              - generic:
+                - button "Adobe 옵션 열기":
+                  - generic [ref=f1e1479] [cursor=pointer]
