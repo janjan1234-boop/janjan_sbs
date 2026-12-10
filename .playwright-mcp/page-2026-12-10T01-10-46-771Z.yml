@@ -1,0 +1,1212 @@
+- generic [ref=f9e1]:
+  - generic [ref=f9e4]:
+    - generic [ref=f9e5]:
+      - link "PC 최상단 배너" [ref=f9e6] [cursor=pointer]:
+        - /url: https://store.ohou.se/exhibitions/10162
+      - link "PC 최상단 배너" [ref=f9e7] [cursor=pointer]:
+        - /url: https://store.ohou.se/exhibitions/10162
+      - link "PC 최상단 배너" [ref=f9e9] [cursor=pointer]:
+        - /url: https://store.ohou.se/exhibitions/10162
+      - button "닫기" [ref=f9e10] [cursor=pointer]
+    - banner [ref=f9e14]:
+      - generic [ref=f9e17]:
+        - link "오늘의집 로고" [ref=f9e19] [cursor=pointer]:
+          - /url: https://ohou.se
+          - img "오늘의집 로고" [ref=f9e20]
+        - generic [ref=f9e21]:
+          - link "집구경" [ref=f9e22] [cursor=pointer]:
+            - /url: https://ohou.se
+          - link "쇼핑" [ref=f9e24] [cursor=pointer]:
+            - /url: /
+          - link "인테리어/생활" [ref=f9e26] [cursor=pointer]:
+            - /url: https://ohou.se/experts
+        - generic [ref=f9e29]:
+          - combobox [ref=f9e31]:
+            - textbox "쇼핑 검색" [ref=f9e36]
+          - link "장바구니 페이지 링크 버튼" [ref=f9e37] [cursor=pointer]:
+            - /url: https://ohou.se/cart
+          - generic [ref=f9e41]:
+            - generic [ref=f9e42]:
+              - link "로그인" [ref=f9e43] [cursor=pointer]:
+                - /url: https://ohou.se/users/sign_in?redirect_to=%2Fstores%2Fgoods%2F438820%3Faffect_type%3DProductCategoryIndex
+              - link "회원가입" [ref=f9e44] [cursor=pointer]:
+                - /url: https://ohou.se/normal_users/new
+              - link "고객센터" [ref=f9e45] [cursor=pointer]:
+                - /url: https://ohou.se/customer_center
+            - button "글쓰기" [ref=f9e47] [cursor=pointer]
+      - generic [ref=f9e55]:
+        - navigation [ref=f9e57]:
+          - link [ref=f9e60] [cursor=pointer]:
+            - /url: /
+            - paragraph [ref=f9e62]: 쇼핑홈
+          - link [ref=f9e65] [cursor=pointer]:
+            - /url: https://ohou.se/store/category?category_id=10000000&order=popular
+            - paragraph [ref=f9e67]: 카테고리
+          - link [ref=f9e70] [cursor=pointer]:
+            - /url: /ranks
+            - paragraph [ref=f9e72]: 랭킹
+          - link [ref=f9e75] [cursor=pointer]:
+            - /url: /today_deals
+            - paragraph [ref=f9e77]: 오늘의딜
+          - link [ref=f9e80] [cursor=pointer]:
+            - /url: /exhibitions/13053?special_feed=true
+            - paragraph [ref=f9e82]: 단독상품
+          - link [ref=f9e85] [cursor=pointer]:
+            - /url: /exhibitions/13062?special_feed=true
+            - paragraph [ref=f9e87]: 오마트
+          - link [ref=f9e90] [cursor=pointer]:
+            - /url: /exhibitions/14883?special_feed=true
+            - paragraph [ref=f9e92]: 원하는날도착
+          - link [ref=f9e95] [cursor=pointer]:
+            - /url: /exhibitions/10020?special_feed=true
+            - paragraph [ref=f9e97]: 오!쇼룸
+          - link [ref=f9e100] [cursor=pointer]:
+            - /url: /exhibitions
+            - paragraph [ref=f9e102]: 기획전
+        - generic [ref=f9e106]:
+          - link "6 우산" [ref=f9e2438] [cursor=pointer]:
+            - /url: https://ohou.se/search/index?query=%EC%9A%B0%EC%82%B0&input_source=integrated&search_affect_type=Issue
+            - generic [ref=f9e2439]:
+              - generic [ref=f9e2440]: "6"
+              - generic [ref=f9e2445]: 우산
+          - button [ref=f9e117] [cursor=pointer]
+    - main [ref=f9e120]:
+      - generic [ref=f9e122]:
+        - navigation "카테고리 경로" [ref=f9e124]:
+          - list [ref=f9e125]:
+            - listitem [ref=f9e126]:
+              - link "주방용품" [ref=f9e127] [cursor=pointer]:
+                - /url: https://ohou.se/store/category?affect_id=438820&affect_type=ProductSaleDetail&category_id=16000000
+            - listitem [ref=f9e132]:
+              - link "컵·잔·텀블러" [ref=f9e133] [cursor=pointer]:
+                - /url: https://ohou.se/store/category?affect_id=438820&affect_type=ProductSaleDetail&category_id=16240000
+            - listitem [ref=f9e138]:
+              - link "찻잔·커피잔" [ref=f9e139] [cursor=pointer]:
+                - /url: https://ohou.se/store/category?affect_id=438820&affect_type=ProductSaleDetail&category_id=16240004
+        - generic [ref=f9e141]:
+          - region [ref=f9e145]:
+            - list [ref=f9e147]:
+              - group "6 of 6" [ref=f9e148]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 6" [ref=f9e150]
+              - group "1 of 6" [ref=f9e151]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color)" [ref=f9e153]
+              - group "2 of 6" [ref=f9e154]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 2" [ref=f9e156]
+            - generic [ref=f9e157]:
+              - button [pressed] [ref=f9e158] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color)" [ref=f9e159]
+              - button [ref=f9e160] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 2" [ref=f9e161]
+              - button [ref=f9e162] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 3" [ref=f9e163]
+              - button [ref=f9e164] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 4" [ref=f9e165]
+              - button [ref=f9e166] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 5" [ref=f9e167]
+              - button [ref=f9e168] [cursor=pointer]:
+                - img "시라쿠스 뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color) 사진 6" [ref=f9e169]
+          - generic [ref=f9e170]:
+            - link "시라쿠스 브랜드 페이지로 이동" [ref=f9e172] [cursor=pointer]:
+              - /url: /brands/3996?affect_id=438820&affect_type=ProductSaleDetail&query=%EC%8B%9C%EB%9D%BC%EC%BF%A0%EC%8A%A4
+              - text: 시라쿠스
+            - generic [ref=f9e173]:
+              - heading "뉴욕 레귤러 커피잔 카푸치노잔 찻잔세트 (250ml, 4 color)" [level=1] [ref=f9e175]
+              - generic [ref=f9e176]:
+                - button "스크랩하기" [ref=f9e177] [cursor=pointer]:
+                  - generic [ref=f9e180]: 9,472
+                - button "공유하기" [ref=f9e181] [cursor=pointer]
+                - generic:
+                  - generic:
+                    - button "카카오톡 공유":
+                      - img "카카오톡 공유"
+                    - button "주소 복사":
+                      - img "주소 복사"
+            - link "리뷰 1257개 보기 (평점 4.8점)" [ref=f9e185] [cursor=pointer]:
+              - /url: "#goods-detail-section-reviews"
+              - generic [ref=f9e222]: 1,257개 리뷰
+            - generic [ref=f9e225]:
+              - generic [ref=f9e226]:
+                - generic [ref=f9e227]:
+                  - generic [ref=f9e228]: 33%
+                  - generic [ref=f9e229]:
+                    - deletion [ref=f9e230]: 22,000원
+                    - button "정보 보기" [ref=f9e232] [cursor=pointer]
+                - generic [ref=f9e237]:
+                  - generic [ref=f9e238]:
+                    - generic [ref=f9e239]: 14,700
+                    - generic [ref=f9e240]: 원
+                  - img "오늘출발뱃지" [ref=f9e242]
+                - generic [ref=f9e243]:
+                  - generic [ref=f9e244]: 13,230
+                  - generic [ref=f9e245]: 원
+                  - generic [ref=f9e246]: 쿠폰 할인가
+              - button "쿠폰 받기" [ref=f9e247] [cursor=pointer]
+            - generic [ref=f9e255]:
+              - generic [ref=f9e256]: 혜택
+              - generic [ref=f9e257]:
+                - generic [ref=f9e258]:
+                  - generic [ref=f9e259]: 15P
+                  - text: 적립 (WELCOME 0.1% 적립)
+                - button "최대 7% 결제할인 (토스)" [ref=f9e262] [cursor=pointer]
+            - generic [ref=f9e268]:
+              - generic [ref=f9e269]: 배송
+              - generic [ref=f9e270]:
+                - generic [ref=f9e271]: 2,500원 (50,000원 이상 구매시 무료배송)
+                - generic [ref=f9e275]:
+                  - generic [ref=f9e276]: 12:00 까지 결제 시
+                  - generic [ref=f9e277]: 오늘 출발
+                  - button "정보 보기" [ref=f9e278] [cursor=pointer]
+                - generic [ref=f9e281]: 일반택배
+                - generic [ref=f9e282]:
+                  - generic [ref=f9e283]: 지역별 차등배송비
+                  - generic [ref=f9e285]: 제주도/도서산간 지역 5,000원
+                - button "12/15(화) 이내 도착 예정 99%" [ref=f9e289] [cursor=pointer]:
+                  - generic [ref=f9e295]:
+                    - text: 12/15(화) 이내 도착 예정
+                    - generic [ref=f9e296]: 99%
+            - separator [ref=f9e299]
+            - generic [ref=f9e300]:
+              - link "시라쿠스 브랜드" [ref=f9e301] [cursor=pointer]:
+                - /url: /brands/3996?affect_id=438820&affect_type=ProductSaleDetail&query=%EC%8B%9C%EB%9D%BC%EC%BF%A0%EC%8A%A4
+                - generic [ref=f9e305]:
+                  - generic [ref=f9e306]: 시라쿠스
+                  - generic [ref=f9e310]: 브랜드
+              - button "브랜드 스크랩" [ref=f9e313] [cursor=pointer]
+            - generic [ref=f9e316]:
+              - combobox "타입" [ref=f9e322] [cursor=pointer]
+              - generic [ref=f9e326]:
+                - generic [ref=f9e327]:
+                  - generic [ref=f9e328]: 주문금액
+                  - generic [ref=f9e329]: 0원
+                - button "받지 않은 쿠폰이 더 있어요 쿠폰 받기" [ref=f9e332] [cursor=pointer]:
+                  - generic [ref=f9e333]: 받지 않은 쿠폰이 더 있어요
+                  - generic [ref=f9e334]: 쿠폰 받기
+                - generic [ref=f9e340]:
+                  - button "장바구니" [ref=f9e341] [cursor=pointer]
+                  - button "바로구매" [ref=f9e344] [cursor=pointer]
+        - navigation "상품 상세 섹션" [ref=f9e351]:
+          - list [ref=f9e352]:
+            - listitem [ref=f9e353]:
+              - link "상품정보" [ref=f9e354] [cursor=pointer]:
+                - /url: "#goods-detail-section-information"
+            - listitem [ref=f9e357]:
+              - link "리뷰 1,257" [active] [ref=f9e358] [cursor=pointer]:
+                - /url: "#goods-detail-section-reviews"
+                - generic [ref=f9e359]:
+                  - generic [ref=f9e360]: 리뷰
+                  - generic [ref=f9e361]: 1,257
+            - listitem [ref=f9e362]:
+              - link "문의 99" [ref=f9e363] [cursor=pointer]:
+                - /url: "#goods-detail-section-question"
+                - generic [ref=f9e364]:
+                  - generic [ref=f9e365]: 문의
+                  - generic [ref=f9e366]: "99"
+            - listitem [ref=f9e367]:
+              - link "배송/환불" [ref=f9e368] [cursor=pointer]:
+                - /url: "#goods-detail-section-delivery"
+            - listitem [ref=f9e371]:
+              - link "추천" [ref=f9e372] [cursor=pointer]:
+                - /url: "#goods-detail-section-suggestion"
+        - generic [ref=f9e375]:
+          - generic [ref=f9e377]:
+            - generic [ref=f9e378]:
+              - generic [ref=f9e379]:
+                - heading "유저들의 스타일링샷1,346" [level=2] [ref=f9e381]
+                - link "스타일링샷 더보기" [ref=f9e382] [cursor=pointer]:
+                  - /url: https://ohou.se/productions/438820/used_card?
+              - region [ref=f9e387]:
+                - list [ref=f9e389]:
+                  - group "5 of 5" [ref=f9e390]
+                  - group "1 of 5" [ref=f9e391]:
+                    - generic [ref=f9e392]:
+                      - link "2층살아요님의 사진 00:59" [ref=f9e393] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/contents/card_collections/22887777?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=28310668
+                        - generic [ref=f9e394]:
+                          - img "2층살아요님의 사진" [ref=f9e395]
+                          - generic [ref=f9e396]: 00:59
+                      - link [ref=f9e398] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/contents/card_collections/7850040?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=9511422
+                        - img "k.dohee님의 사진" [ref=f9e400]
+                      - link [ref=f9e401] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/projects/44382?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=8232708
+                        - img "fromtak님의 사진" [ref=f9e403]
+                      - link [ref=f9e404] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/projects/118676?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=19688975
+                        - img "백솨니님의 사진" [ref=f9e406]
+                  - group "2 of 5" [ref=f9e407]:
+                    - generic [ref=f9e408]:
+                      - link [ref=f9e409] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/contents/card_collections/9693130?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=11770359
+                        - img "sue_수님의 사진" [ref=f9e411]
+                      - link [ref=f9e412] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/contents/card_collections/5341246?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=6599423
+                        - img "오리아내님의 사진" [ref=f9e414]
+                      - link [ref=f9e415] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/projects/38554?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=6544401
+                        - img "sh_home1002님의 사진" [ref=f9e417]
+                      - link [ref=f9e418] [cursor=pointer]:
+                        - /url: https://contents.ohou.se/projects/40278?affect_type=ProductSaleDetailCards&affect_id=438820&content_breed=styling_shot&card_id=7156769
+                        - img "izu_home님의 사진" [ref=f9e420]
+                - button "다음" [ref=f9e421] [cursor=pointer]
+              - link [ref=f9e430] [cursor=pointer]:
+                - /url: https://ohou.se/productions/438820/used_card?
+                - button "스타일링샷 전체보기" [ref=f9e431]
+              - generic [ref=f9e438]: 해당 상품을 사용하는 유저들이 직접 태그한 콘텐츠로, 스타일링샷 속 상품과 실제 판매 상품이 다를 수 있습니다.
+            - generic [ref=f9e440]:
+              - heading "함께 둘러보면 좋아요 AD" [level=2] [ref=f9e443]:
+                - generic [ref=f9e444]:
+                  - text: 함께 둘러보면 좋아요
+                  - generic [ref=f9e445]: AD
+              - generic [ref=f9e449]:
+                - list [ref=f9e451]:
+                  - listitem [ref=f9e452]:
+                    - article [ref=f9e454]:
+                      - link [ref=f9e455] [cursor=pointer]:
+                        - /url: /goods/1679134
+                      - generic [ref=f9e457]:
+                        - button "스크랩" [ref=f9e458] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e465]
+                      - generic [ref=f9e466]:
+                        - generic [ref=f9e468]:
+                          - paragraph [ref=f9e470]: 시라쿠스
+                          - paragraph [ref=f9e471]: "[반짝특가] 뉴욕 킹스인 카푸치노 커피잔 세트 250ml 4컬러"
+                        - generic [ref=f9e474]:
+                          - generic [ref=f9e475]: 20%
+                          - generic [ref=f9e476]: 14,700
+                        - generic [ref=f9e479]:
+                          - generic [ref=f9e480]: "4.9"
+                          - generic [aria-hidden] [ref=f9e485]: ·
+                          - generic [ref=f9e486]: 리뷰 166
+                        - generic [ref=f9e487]:
+                          - img "오늘출발뱃지" [ref=f9e489]
+                          - generic [ref=f9e490]: 평일 12:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e492]
+                          - generic [ref=f9e495]: 최대 10% 쿠폰
+                  - listitem [ref=f9e501]:
+                    - article [ref=f9e503]:
+                      - link [ref=f9e504] [cursor=pointer]:
+                        - /url: /goods/1679135
+                      - generic [ref=f9e506]:
+                        - button "스크랩" [ref=f9e507] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e514]
+                      - generic [ref=f9e515]:
+                        - generic [ref=f9e517]:
+                          - paragraph [ref=f9e519]: 시라쿠스
+                          - paragraph [ref=f9e520]: 뉴욕 킹스인 카페라떼 커피잔 세트 320ml 4컬러
+                        - generic [ref=f9e522]:
+                          - paragraph [ref=f9e524]: 특별인증가
+                          - generic [ref=f9e525]:
+                            - generic [ref=f9e526]: 19%
+                            - generic [ref=f9e527]: 15,300
+                        - generic [ref=f9e530]:
+                          - generic [ref=f9e531]: "4.8"
+                          - generic [aria-hidden] [ref=f9e536]: ·
+                          - generic [ref=f9e537]: 리뷰 291
+                        - generic [ref=f9e538]:
+                          - img "오늘출발뱃지" [ref=f9e540]
+                          - generic [ref=f9e541]: 평일 12:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e543]
+                          - generic [ref=f9e546]: 최대 10% 쿠폰
+                  - listitem [ref=f9e552]:
+                    - article [ref=f9e554]:
+                      - link [ref=f9e555] [cursor=pointer]:
+                        - /url: /goods/1679133
+                      - generic [ref=f9e557]:
+                        - button "스크랩" [ref=f9e558] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e565]
+                      - generic [ref=f9e566]:
+                        - generic [ref=f9e568]:
+                          - paragraph [ref=f9e570]: 시라쿠스
+                          - paragraph [ref=f9e571]: "[반짝특가] 뉴욕 킹스인 에스프레소 커피잔 세트 100ml 4컬러"
+                        - generic [ref=f9e573]:
+                          - paragraph [ref=f9e575]: 특별인증가
+                          - generic [ref=f9e576]:
+                            - generic [ref=f9e577]: 20%
+                            - generic [ref=f9e578]: 13,200
+                        - generic [ref=f9e581]:
+                          - generic [ref=f9e582]: "4.9"
+                          - generic [aria-hidden] [ref=f9e587]: ·
+                          - generic [ref=f9e588]: 리뷰 11
+                        - generic [ref=f9e589]:
+                          - img "오늘출발뱃지" [ref=f9e591]
+                          - generic [ref=f9e592]: 평일 12:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e594]
+                          - generic [ref=f9e597]: 최대 10% 쿠폰
+                  - listitem [ref=f9e603]:
+                    - article [ref=f9e605]:
+                      - link [ref=f9e606] [cursor=pointer]:
+                        - /url: /goods/3667767
+                      - generic [ref=f9e608]:
+                        - button "스크랩" [ref=f9e609] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e616]
+                      - generic [ref=f9e617]:
+                        - generic [ref=f9e619]:
+                          - paragraph [ref=f9e621]: 시라쿠스
+                          - paragraph [ref=f9e622]: 쉐난고 카디날 빈티지 카페 티컵 카페라떼잔세트 350ml
+                        - generic [ref=f9e625]:
+                          - generic [ref=f9e626]: 40%
+                          - generic [ref=f9e627]: 22,200
+                        - generic [ref=f9e630]:
+                          - generic [ref=f9e631]: "4.6"
+                          - generic [aria-hidden] [ref=f9e636]: ·
+                          - generic [ref=f9e637]: 리뷰 7
+                        - generic [ref=f9e638]:
+                          - img "오늘출발뱃지" [ref=f9e640]
+                          - generic [ref=f9e641]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e643]
+                          - generic [ref=f9e646]: 최대 10% 쿠폰
+                  - listitem [ref=f9e652]:
+                    - article [ref=f9e654]:
+                      - link [ref=f9e655] [cursor=pointer]:
+                        - /url: /goods/3667765
+                      - generic [ref=f9e657]:
+                        - button "스크랩" [ref=f9e658] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e665]
+                      - generic [ref=f9e666]:
+                        - generic [ref=f9e668]:
+                          - paragraph [ref=f9e670]: 시라쿠스
+                          - paragraph [ref=f9e671]: 쉐난고 카디날 빈티지 카페 티컵 커피잔세트 250ml
+                        - generic [ref=f9e674]:
+                          - generic [ref=f9e675]: 40%
+                          - generic [ref=f9e676]: 19,800
+                        - generic [ref=f9e677]: "84"
+                        - generic [ref=f9e684]:
+                          - img "오늘출발뱃지" [ref=f9e686]
+                          - generic [ref=f9e687]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e689]
+                          - generic [ref=f9e692]: 최대 10% 쿠폰
+                  - listitem [ref=f9e698]:
+                    - article [ref=f9e700]:
+                      - link [ref=f9e701] [cursor=pointer]:
+                        - /url: /goods/2370847
+                      - generic [ref=f9e703]:
+                        - button "스크랩" [ref=f9e704] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e711]
+                      - generic [ref=f9e712]:
+                        - generic [ref=f9e714]:
+                          - paragraph [ref=f9e716]: 시라쿠스
+                          - paragraph [ref=f9e717]: 시라쿠스 뉴욕 킹스인 빈티지 카페라떼잔세트 320ml
+                        - generic [ref=f9e720]:
+                          - generic [ref=f9e721]: 40%
+                          - generic [ref=f9e722]: 18,900
+                        - generic [ref=f9e725]:
+                          - generic [ref=f9e726]: "5"
+                          - generic [aria-hidden] [ref=f9e731]: ·
+                          - generic [ref=f9e732]: 리뷰 2
+                        - generic [ref=f9e733]:
+                          - img "오늘출발뱃지" [ref=f9e735]
+                          - generic [ref=f9e736]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e738]
+                          - generic [ref=f9e741]: 최대 10% 쿠폰
+                  - listitem [ref=f9e747]:
+                    - article [ref=f9e749]:
+                      - link [ref=f9e750] [cursor=pointer]:
+                        - /url: /goods/4111611
+                      - generic [ref=f9e752]:
+                        - button "스크랩" [ref=f9e753] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e760]
+                      - generic [ref=f9e761]:
+                        - generic [ref=f9e763]:
+                          - paragraph [ref=f9e765]: 모리다인
+                          - paragraph [ref=f9e766]: 다인의 정원 티웨어 컬렉션 찻잔 소서 1인 세트 (기프트박스 포함) 커피잔 받침 연말 선물
+                        - generic [ref=f9e769]:
+                          - generic [ref=f9e770]: 31%
+                          - generic [ref=f9e771]: 23,900
+                        - generic [ref=f9e774]:
+                          - generic [ref=f9e775]: "4.9"
+                          - generic [aria-hidden] [ref=f9e780]: ·
+                          - generic [ref=f9e781]: 리뷰 23
+                        - generic [ref=f9e782]:
+                          - img "오늘출발뱃지" [ref=f9e784]
+                          - generic [ref=f9e785]: 평일 13:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e787]
+                          - generic [ref=f9e790]: 최대 5% 쿠폰
+                  - listitem [ref=f9e796]:
+                    - article [ref=f9e798]:
+                      - link [ref=f9e799] [cursor=pointer]:
+                        - /url: /goods/854837
+                      - generic [ref=f9e801]:
+                        - button "스크랩" [ref=f9e802] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e809]
+                      - generic [ref=f9e810]:
+                        - generic [ref=f9e812]:
+                          - paragraph [ref=f9e814]: 시라쿠스
+                          - paragraph [ref=f9e815]: 시라쿠스 메이플 커피잔세트 200ml 7color
+                        - generic [ref=f9e818]:
+                          - generic [ref=f9e819]: 40%
+                          - generic [ref=f9e820]: 14,400
+                        - generic [ref=f9e823]:
+                          - generic [ref=f9e824]: "4.8"
+                          - generic [aria-hidden] [ref=f9e829]: ·
+                          - generic [ref=f9e830]: 리뷰 16
+                        - generic [ref=f9e831]:
+                          - img "오늘출발뱃지" [ref=f9e833]
+                          - generic [ref=f9e834]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e836]
+                          - generic [ref=f9e839]: 최대 10% 쿠폰
+                  - listitem [ref=f9e845]:
+                    - article [ref=f9e847]:
+                      - link [ref=f9e848] [cursor=pointer]:
+                        - /url: /goods/630594
+                      - generic [ref=f9e850]:
+                        - button "스크랩" [ref=f9e851] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e858]
+                      - generic [ref=f9e859]:
+                        - generic [ref=f9e861]:
+                          - paragraph [ref=f9e863]: 시라쿠스
+                          - paragraph [ref=f9e864]: "[반짝특가] 메이플 라인/코지 7컬러 커피잔 세트"
+                        - generic [ref=f9e867]:
+                          - generic [ref=f9e868]: 20%
+                          - generic [ref=f9e869]: 14,400
+                        - generic [ref=f9e872]:
+                          - generic [ref=f9e873]: "4.8"
+                          - generic [aria-hidden] [ref=f9e878]: ·
+                          - generic [ref=f9e879]: 리뷰 713
+                        - generic [ref=f9e880]:
+                          - img "오늘출발뱃지" [ref=f9e882]
+                          - generic [ref=f9e883]: 평일 12:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e885]
+                          - generic [ref=f9e888]: 최대 10% 쿠폰
+                  - listitem [ref=f9e894]:
+                    - article [ref=f9e896]:
+                      - link [ref=f9e897] [cursor=pointer]:
+                        - /url: /goods/1711791
+                      - generic [ref=f9e899]:
+                        - button "스크랩" [ref=f9e900] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e907]
+                      - generic [ref=f9e908]:
+                        - generic [ref=f9e910]:
+                          - paragraph [ref=f9e912]: 시라쿠스
+                          - paragraph [ref=f9e913]: 뉴욕 빈티지 레트로 카푸치노잔세트 250ml
+                        - generic [ref=f9e915]:
+                          - paragraph [ref=f9e917]: 특별인증가
+                          - generic [ref=f9e918]:
+                            - generic [ref=f9e919]: 40%
+                            - generic [ref=f9e920]: 14,700
+                        - generic [ref=f9e921]: "50"
+                        - generic [ref=f9e928]:
+                          - img "오늘출발뱃지" [ref=f9e930]
+                          - generic [ref=f9e931]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e933]
+                          - generic [ref=f9e936]: 최대 10% 쿠폰
+                  - listitem [ref=f9e942]:
+                    - article [ref=f9e944]:
+                      - link [ref=f9e945] [cursor=pointer]:
+                        - /url: /goods/3667768
+                      - generic [ref=f9e947]:
+                        - button "스크랩" [ref=f9e948] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e955]
+                      - generic [ref=f9e956]:
+                        - generic [ref=f9e958]:
+                          - paragraph [ref=f9e960]: 시라쿠스
+                          - paragraph [ref=f9e961]: 쉐난고 카디날 빈티지 카페 커피 선물 일자머그 400ml
+                        - generic [ref=f9e964]:
+                          - generic [ref=f9e965]: 40%
+                          - generic [ref=f9e966]: 10,500
+                        - generic [ref=f9e969]:
+                          - generic [ref=f9e970]: "4.9"
+                          - generic [aria-hidden] [ref=f9e975]: ·
+                          - generic [ref=f9e976]: 리뷰 13
+                        - generic [ref=f9e977]:
+                          - img "오늘출발뱃지" [ref=f9e979]
+                          - generic [ref=f9e980]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e982]
+                          - generic [ref=f9e985]: 최대 10% 쿠폰
+                  - listitem [ref=f9e991]:
+                    - article [ref=f9e993]:
+                      - link [ref=f9e994] [cursor=pointer]:
+                        - /url: /goods/3125031
+                      - generic [ref=f9e996]:
+                        - button "스크랩" [ref=f9e997] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1004]
+                      - generic [ref=f9e1005]:
+                        - generic [ref=f9e1007]:
+                          - paragraph [ref=f9e1009]: VBC까사
+                          - paragraph [ref=f9e1010]: "[공식] 인칸토 바로크 에스프레소잔세트"
+                        - generic [ref=f9e1013]:
+                          - generic [ref=f9e1014]: 37%
+                          - generic [ref=f9e1015]: 63,000
+                        - generic [ref=f9e1018]:
+                          - generic [ref=f9e1019]: "5"
+                          - generic [aria-hidden] [ref=f9e1024]: ·
+                          - generic [ref=f9e1025]: 리뷰 1
+                        - generic [ref=f9e1026]:
+                          - img "오늘출발뱃지" [ref=f9e1028]
+                          - generic [ref=f9e1029]: 평일 13:00까지 결제시
+                          - generic "무료배송" [ref=f9e1031]
+                          - generic [ref=f9e1034]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1040]:
+                    - article [ref=f9e1042]:
+                      - link [ref=f9e1043] [cursor=pointer]:
+                        - /url: /goods/2370846
+                      - generic [ref=f9e1045]:
+                        - button "스크랩" [ref=f9e1046] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1053]
+                      - generic [ref=f9e1054]:
+                        - generic [ref=f9e1056]:
+                          - paragraph [ref=f9e1058]: 시라쿠스
+                          - paragraph [ref=f9e1059]: 시라쿠스 뉴욕 킹스인 빈티지 카푸치노잔세트 250ml
+                        - generic [ref=f9e1062]:
+                          - generic [ref=f9e1063]: 40%
+                          - generic [ref=f9e1064]: 17,700
+                        - generic [ref=f9e1067]:
+                          - generic [ref=f9e1068]: "5"
+                          - generic [aria-hidden] [ref=f9e1073]: ·
+                          - generic [ref=f9e1074]: 리뷰 2
+                        - generic [ref=f9e1075]:
+                          - img "오늘출발뱃지" [ref=f9e1077]
+                          - generic [ref=f9e1078]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1080]
+                          - generic [ref=f9e1083]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1089]:
+                    - article [ref=f9e1091]:
+                      - link [ref=f9e1092] [cursor=pointer]:
+                        - /url: /goods/1248880
+                      - generic [ref=f9e1094]:
+                        - button "스크랩" [ref=f9e1095] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1102]
+                      - generic [ref=f9e1103]:
+                        - generic [ref=f9e1105]:
+                          - paragraph [ref=f9e1107]: 시라쿠스
+                          - paragraph [ref=f9e1108]: "[반짝특가] 시라쿠스 로렐 리프 커피잔+잔받침 2P세트"
+                        - generic [ref=f9e1110]:
+                          - paragraph [ref=f9e1112]: 특별인증가
+                          - generic [ref=f9e1113]:
+                            - generic [ref=f9e1114]: 30%
+                            - generic [ref=f9e1115]: 68,600
+                        - generic [ref=f9e1118]:
+                          - generic [ref=f9e1119]: "4.7"
+                          - generic [aria-hidden] [ref=f9e1124]: ·
+                          - generic [ref=f9e1125]: 리뷰 133
+                        - generic [ref=f9e1126]:
+                          - img "오늘출발뱃지" [ref=f9e1128]
+                          - generic [ref=f9e1129]: 평일 12:00까지 결제시
+                          - generic "무료배송" [ref=f9e1131]
+                          - generic [ref=f9e1134]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1140]:
+                    - article [ref=f9e1142]:
+                      - link [ref=f9e1143] [cursor=pointer]:
+                        - /url: /goods/2370848
+                      - generic [ref=f9e1145]:
+                        - button "스크랩" [ref=f9e1146] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1153]
+                      - generic [ref=f9e1154]:
+                        - generic [ref=f9e1156]:
+                          - paragraph [ref=f9e1158]: 시라쿠스
+                          - paragraph [ref=f9e1159]: 시라쿠스 뉴욕 킹스인 빈티지 레트로 일자머그 300ml
+                        - generic [ref=f9e1162]:
+                          - generic [ref=f9e1163]: 40%
+                          - generic [ref=f9e1164]: 8,700
+                        - generic [ref=f9e1167]:
+                          - generic [ref=f9e1168]: "5"
+                          - generic [aria-hidden] [ref=f9e1173]: ·
+                          - generic [ref=f9e1174]: 리뷰 4
+                        - generic [ref=f9e1175]:
+                          - img "오늘출발뱃지" [ref=f9e1177]
+                          - generic [ref=f9e1178]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1180]
+                          - generic [ref=f9e1183]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1189]:
+                    - article [ref=f9e1191]:
+                      - link [ref=f9e1192] [cursor=pointer]:
+                        - /url: /goods/2060324
+                      - generic [ref=f9e1194]:
+                        - button "스크랩" [ref=f9e1195] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1202]
+                      - generic [ref=f9e1203]:
+                        - generic [ref=f9e1205]:
+                          - paragraph [ref=f9e1207]: 웬즈데이오프
+                          - paragraph [ref=f9e1208]: 소주잔 사케잔 도쿠리세트 술잔 신혼부부선물 세트
+                        - generic [ref=f9e1211]:
+                          - generic [ref=f9e1212]: 21%
+                          - generic [ref=f9e1213]: 29,900
+                        - generic [ref=f9e1216]:
+                          - generic [ref=f9e1217]: "4.9"
+                          - generic [aria-hidden] [ref=f9e1222]: ·
+                          - generic [ref=f9e1223]: 리뷰 133
+                        - generic [ref=f9e1224]:
+                          - img "오늘출발뱃지" [ref=f9e1226]
+                          - generic [ref=f9e1227]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1229]
+                  - listitem [ref=f9e1232]:
+                    - article [ref=f9e1234]:
+                      - link [ref=f9e1235] [cursor=pointer]:
+                        - /url: /goods/3350315
+                      - generic [ref=f9e1237]:
+                        - button "스크랩" [ref=f9e1238] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1245]
+                      - generic [ref=f9e1246]:
+                        - generic [ref=f9e1248]:
+                          - paragraph [ref=f9e1250]: 시라쿠스
+                          - paragraph [ref=f9e1251]: 레터링 빈티지 카페 카푸치노잔세트 230ml
+                        - generic [ref=f9e1254]:
+                          - generic [ref=f9e1255]: 40%
+                          - generic [ref=f9e1256]: 35,400
+                        - generic [ref=f9e1257]: "49"
+                        - generic [ref=f9e1264]:
+                          - img "오늘출발뱃지" [ref=f9e1266]
+                          - generic [ref=f9e1267]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1269]
+                          - generic [ref=f9e1272]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1278]:
+                    - article [ref=f9e1280]:
+                      - link [ref=f9e1281] [cursor=pointer]:
+                        - /url: /goods/3350316
+                      - generic [ref=f9e1283]:
+                        - button "스크랩" [ref=f9e1284] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1291]
+                      - generic [ref=f9e1292]:
+                        - generic [ref=f9e1294]:
+                          - paragraph [ref=f9e1296]: 시라쿠스
+                          - paragraph [ref=f9e1297]: 레터링 빈티지 카페 카페라떼잔세트 330ml
+                        - generic [ref=f9e1300]:
+                          - generic [ref=f9e1301]: 40%
+                          - generic [ref=f9e1302]: 38,400
+                        - generic [ref=f9e1305]:
+                          - generic [ref=f9e1306]: "5"
+                          - generic [aria-hidden] [ref=f9e1311]: ·
+                          - generic [ref=f9e1312]: 리뷰 3
+                        - generic [ref=f9e1313]:
+                          - img "오늘출발뱃지" [ref=f9e1315]
+                          - generic [ref=f9e1316]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1318]
+                          - generic [ref=f9e1321]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1327]:
+                    - article [ref=f9e1329]:
+                      - link [ref=f9e1330] [cursor=pointer]:
+                        - /url: /goods/1711793
+                      - generic [ref=f9e1332]:
+                        - button "스크랩" [ref=f9e1333] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1340]
+                      - generic [ref=f9e1341]:
+                        - generic [ref=f9e1343]:
+                          - paragraph [ref=f9e1345]: 시라쿠스
+                          - paragraph [ref=f9e1346]: 뉴욕 빈티지 레트로 카페라떼잔세트 320ml
+                        - generic [ref=f9e1349]:
+                          - generic [ref=f9e1350]: 40%
+                          - generic [ref=f9e1351]: 15,300
+                        - generic [ref=f9e1354]:
+                          - generic [ref=f9e1355]: "5"
+                          - generic [aria-hidden] [ref=f9e1360]: ·
+                          - generic [ref=f9e1361]: 리뷰 1
+                        - generic [ref=f9e1362]:
+                          - img "오늘출발뱃지" [ref=f9e1364]
+                          - generic [ref=f9e1365]: 평일 15:00까지 결제시
+                          - generic "조건부 무료배송" [ref=f9e1367]
+                          - generic [ref=f9e1370]: 최대 10% 쿠폰
+                  - listitem [ref=f9e1376]:
+                    - article [ref=f9e1378]:
+                      - link [ref=f9e1379] [cursor=pointer]:
+                        - /url: /goods/1914609
+                      - generic [ref=f9e1381]:
+                        - button "스크랩" [ref=f9e1382] [cursor=pointer]
+                        - img "상품-썸네일-이미지" [ref=f9e1389]
+                      - generic [ref=f9e1390]:
+                        - generic [ref=f9e1392]:
+                          - paragraph [ref=f9e1394]: 세임디
+                          - paragraph [ref=f9e1395]: 파리스 커피잔 세트
+                        - generic [ref=f9e1396]: 33,000
+                        - generic [ref=f9e1402]:
+                          - generic [ref=f9e1403]: "4.9"
+                          - generic [aria-hidden] [ref=f9e1408]: ·
+                          - generic [ref=f9e1409]: 리뷰 121
+                        - generic "조건부 무료배송" [ref=f9e1412]
+                - button "다음" [ref=f9e1415] [cursor=pointer]
+            - generic [ref=f9e1418]:
+              - heading "상품정보" [level=2] [ref=f9e1421]
+              - generic [ref=f9e1422]:
+                - generic [ref=f9e1423]:
+                  - img "판매자 공지 1" [ref=f9e1424]
+                  - img "판매자 공지 2" [ref=f9e1425]
+                - table [ref=f9e1437]:
+                  - rowgroup [ref=f9e1438]:
+                    - row [ref=f9e1439]:
+                      - rowheader "품명 및 모델명" [ref=f9e1440]
+                      - cell "제품상세참조" [ref=f9e1441]
+                    - row [ref=f9e1442]:
+                      - rowheader "재질" [ref=f9e1443]
+                      - cell "도자기" [ref=f9e1444]
+                    - row [ref=f9e1445]:
+                      - rowheader "구성품" [ref=f9e1446]
+                      - cell "1P" [ref=f9e1447]
+                    - row [ref=f9e1448]:
+                      - rowheader "크기" [ref=f9e1449]
+                      - cell "제품상세참조" [ref=f9e1450]
+                    - row [ref=f9e1451]:
+                      - rowheader "동일모델의 출시년월" [ref=f9e1452]
+                      - cell "2018 11월" [ref=f9e1453]
+                    - row [ref=f9e1454]:
+                      - rowheader "제조자, 수입품의 경우 수입자를 함께 표기" [ref=f9e1455]
+                      - cell "코지테이블 협력업체 (시라쿠스)" [ref=f9e1456]
+                    - row [ref=f9e1457]:
+                      - rowheader "제조국" [ref=f9e1458]
+                      - cell "중국 OEM" [ref=f9e1459]
+                    - row [ref=f9e1460]:
+                      - rowheader "수입기구 또는 용기ㆍ포장" [ref=f9e1461]
+                      - cell "해당사항 없음" [ref=f9e1462]
+                    - row [ref=f9e1463]:
+                      - rowheader "품질보증기준" [ref=f9e1464]
+                      - cell "제품상세참조" [ref=f9e1465]
+                    - row [ref=f9e1466]:
+                      - rowheader "A/S 책임자와 전화번호" [ref=f9e1467]
+                      - cell "제품상세참조" [ref=f9e1468]
+            - generic [ref=f9e1469]:
+              - generic [ref=f9e1470]:
+                - generic [ref=f9e1471]:
+                  - heading "리뷰1,257" [level=2] [ref=f9e1472]
+                  - button "리뷰 운영 안내 보기" [ref=f9e1473] [cursor=pointer]
+                - button "리뷰 남기기" [ref=f9e1478] [cursor=pointer]
+              - generic [ref=f9e1482]:
+                - generic [ref=f9e1483]:
+                  - generic "4.8점" [ref=f9e1484]
+                  - generic [ref=f9e1520]: "4.8"
+                - generic [ref=f9e1521]:
+                  - generic [ref=f9e1522]:
+                    - generic [ref=f9e1523]: 5점
+                    - generic [ref=f9e1526]: 1,103
+                  - generic [ref=f9e1527]:
+                    - generic [ref=f9e1528]: 4점
+                    - generic [ref=f9e1531]: "127"
+                  - generic [ref=f9e1532]:
+                    - generic [ref=f9e1533]: 3점
+                    - generic [ref=f9e1536]: "25"
+                  - generic [ref=f9e1537]:
+                    - generic [ref=f9e1538]: 2점
+                    - generic [ref=f9e1541]: "1"
+                  - generic [ref=f9e1542]:
+                    - generic [ref=f9e1543]: 1점
+                    - generic [ref=f9e1546]: "1"
+              - generic [ref=f9e1548]:
+                - generic [ref=f9e1549]:
+                  - button "베스트순" [pressed] [ref=f9e1550] [cursor=pointer]
+                  - button "최신순" [ref=f9e1553] [cursor=pointer]
+                - list [ref=f9e1557]:
+                  - listitem [ref=f9e1559]:
+                    - button "별점" [ref=f9e1560] [cursor=pointer]
+                  - listitem [ref=f9e1568]:
+                    - button "옵션" [ref=f9e1569] [cursor=pointer]
+              - article [ref=f9e1576]:
+                - generic [ref=f9e1577]:
+                  - link [ref=f9e1578] [cursor=pointer]:
+                    - /url: https://ohou.se/users/21926774
+                    - img "자연288님의 프로필 이미지" [ref=f9e1579]
+                  - generic [ref=f9e1580]:
+                    - generic [ref=f9e1581]: 자연288
+                    - generic [ref=f9e1582]:
+                      - generic "5점" [ref=f9e1583]
+                      - generic [ref=f9e1619]: 2026.10.15 ∙ 오늘의집 구매
+                - generic [ref=f9e1620]: 화이트
+                - button "리뷰 이미지 크게 보기" [ref=f9e1622] [cursor=pointer]:
+                  - img "자연288님의 리뷰 이미지" [ref=f9e1623]
+                - paragraph [ref=f9e1625]: 잘 받았어요! 생각했던 것보다 더 마음에 들고 만족스러워요ㅎㅎ 배송도 괜찮고 제품도 마음에 들어서 잘 쓰고 있어요. 다음에도 필요한 거 있으면 또 구매할게요 :)
+                - button "도움돼요" [ref=f9e1627] [cursor=pointer]
+              - article [ref=f9e1638]:
+                - generic [ref=f9e1639]:
+                  - link [ref=f9e1640] [cursor=pointer]:
+                    - /url: https://ohou.se/users/4101874
+                    - img "yeonnni.zip님의 프로필 이미지" [ref=f9e1641]
+                  - generic [ref=f9e1642]:
+                    - generic [ref=f9e1643]: yeonnni.zip
+                    - generic [ref=f9e1644]:
+                      - generic "5점" [ref=f9e1645]
+                      - generic [ref=f9e1681]: 2026.10.06 ∙ 오늘의집 구매
+                - generic [ref=f9e1682]: 화이트
+                - button "리뷰 이미지 크게 보기" [ref=f9e1684] [cursor=pointer]:
+                  - img "yeonnni.zip님의 리뷰 이미지" [ref=f9e1685]
+                - paragraph [ref=f9e1687]: 깔끔한 화이트 컬러라 어떤 식기와 함께 두어도 잘 어울려요. 군더더기 없이 단정한 디자인이라 질리지 않고, 커피 마실 때마다 예쁘게 잘 쓰고 있어요🤍 역시 시라쿠스는 깔끔해서 만족스럽네요~!
+                - button "도움돼요" [ref=f9e1689] [cursor=pointer]
+              - article [ref=f9e1700]:
+                - generic [ref=f9e1701]:
+                  - link [ref=f9e1702] [cursor=pointer]:
+                    - /url: https://ohou.se/users/22455345
+                    - img "동글동글티미님의 프로필 이미지" [ref=f9e1703]
+                  - generic [ref=f9e1704]:
+                    - generic [ref=f9e1705]: 동글동글티미
+                    - generic [ref=f9e1706]:
+                      - generic "5점" [ref=f9e1707]
+                      - generic [ref=f9e1743]: 2026.08.23 ∙ 오늘의집 구매
+                - generic [ref=f9e1744]: 화이트
+                - button "리뷰 이미지 크게 보기" [ref=f9e1746] [cursor=pointer]:
+                  - img "동글동글티미님의 리뷰 이미지" [ref=f9e1747]
+                - paragraph [ref=f9e1749]: 흰색의 커피잔이 깔끔하고 예쁩니다 라떼를 즐겨마시는데 라떼잔으로 사용하기엔 조금 작은듯하구요 요즘은 아이스를 마시고 있어 쉬고있지만 선선해지면 요 잔에 따뜻하게 마시려구요
+                - button "도움돼요" [ref=f9e1751] [cursor=pointer]
+              - article [ref=f9e1762]:
+                - generic [ref=f9e1763]:
+                  - link [ref=f9e1764] [cursor=pointer]:
+                    - /url: https://ohou.se/users/18945366
+                    - img "뇽꾸뇽꾸님의 프로필 이미지" [ref=f9e1765]
+                  - generic [ref=f9e1766]:
+                    - generic [ref=f9e1767]: 뇽꾸뇽꾸
+                    - generic [ref=f9e1768]:
+                      - generic "5점" [ref=f9e1769]
+                      - generic [ref=f9e1805]: 2026.07.31 ∙ 오늘의집 구매
+                - generic [ref=f9e1806]: 킹스인_블루
+                - button "리뷰 이미지 크게 보기" [ref=f9e1808] [cursor=pointer]:
+                  - img "뇽꾸뇽꾸님의 리뷰 이미지" [ref=f9e1809]
+                - paragraph [ref=f9e1811]: 저희집 홈카페 꾸민다고 공들여 하나하나 고른 아이템들인데 따뜻한 커피를 먹고싶은 생각이 나는컵을 찾아보다 믿고보는 시라쿠스 머그컵 구매했는데 역시나 잘어울리네요
+                - button "도움돼요" [ref=f9e1813] [cursor=pointer]
+              - article [ref=f9e1824]:
+                - generic [ref=f9e1825]:
+                  - link [ref=f9e1826] [cursor=pointer]:
+                    - /url: https://ohou.se/users/1318897
+                    - img "희돌스님의 프로필 이미지" [ref=f9e1827]
+                  - generic [ref=f9e1828]:
+                    - generic [ref=f9e1829]: 희돌스
+                    - generic [ref=f9e1830]:
+                      - generic "5점" [ref=f9e1831]
+                      - generic [ref=f9e1867]: 2026.01.18 ∙ 오늘의집 구매
+                - generic [ref=f9e1868]: 화이트
+                - paragraph [ref=f9e1871]: 친구 생일선물로 색깔별로 하나씩 샀어요. 원래 라떼 잔이 갖고 싶다고 하더니 크기가 커서 카푸치노잔 사달라고 하더라구요. 코지한게 이쁘다고 좋아해줘서 저도 기분 좋아요
+                - generic [ref=f9e1872]:
+                  - paragraph [ref=f9e1873]:
+                    - text: 오늘의집 고객센터
+                    - generic [ref=f9e1874]: ∙ 2026.01.20
+                  - paragraph [ref=f9e1875]: 리뷰에 등록된 사진(동영상)이 운영 정책에 따라 블라인드 처리되었습니다.
+                - button "도움돼요 1" [ref=f9e1877] [cursor=pointer]:
+                  - generic [ref=f9e1887]: 도움돼요
+                  - generic [ref=f9e1888]: "1"
+              - navigation "페이지 이동" [ref=f9e1890]:
+                - button "이전 페이지" [disabled]
+                - button "1" [ref=f9e1891] [cursor=pointer]
+                - button "2" [ref=f9e1894] [cursor=pointer]
+                - button "3" [ref=f9e1897] [cursor=pointer]
+                - button "4" [ref=f9e1900] [cursor=pointer]
+                - button "5" [ref=f9e1903] [cursor=pointer]
+                - button "6" [ref=f9e1906] [cursor=pointer]
+                - button "7" [ref=f9e1909] [cursor=pointer]
+                - button "8" [ref=f9e1912] [cursor=pointer]
+                - button "9" [ref=f9e1915] [cursor=pointer]
+                - button "다음 페이지" [ref=f9e1918] [cursor=pointer]
+              - paragraph [ref=f9e1924]: 앱에서 더 많은 사진과 동영상 리뷰를 볼 수 있어요
+            - generic [ref=f9e1925]:
+              - generic [ref=f9e1926]:
+                - heading "문의99" [level=2] [ref=f9e1928]
+                - button "문의하기" [ref=f9e1929] [cursor=pointer]
+              - article [ref=f9e1932]:
+                - generic [ref=f9e1933]: 비구매 | 상품 | 답변완료
+                - paragraph [ref=f9e1934]: 희돌* | 2025년 11월 20일 11시 16분
+                - generic [ref=f9e1935]:
+                  - generic [ref=f9e1936]: Q
+                  - generic [ref=f9e1937]: 킹스인 카푸치노 잔인거지요? 동일 판매자 제품 중에 킹스인 카푸치노라고 되어있는 상품이 따로 있는데 동일상품인가요? 문의에 가품의심된다는 내용도 있는데 진품 맞나요?
+                - generic [ref=f9e1939]:
+                  - generic [ref=f9e1940]: A
+                  - generic [ref=f9e1941]:
+                    - generic [ref=f9e1942]:
+                      - generic [ref=f9e1943]: 코지테이블
+                      - generic [ref=f9e1944]: 2025년 11월 20일 11시 42분
+                    - paragraph [ref=f9e1945]: 안녕하세요 고객님. 문의 주신 상품은 정품 시라쿠스 뉴욕 킹스인 카푸치노 세트가 맞습니다 :) '시라쿠스' 브랜드만 노출되어 헷갈리실 수 있으나 여러 판매자들이 동일 브랜드를 판매하고 있기 때문에 상품명은 판매자 별로 차이가 있는 점 참고 부탁드립니다. 감사합니다.
+              - article [ref=f9e1946]:
+                - generic [ref=f9e1947]: 비구매 | 상품 | 답변완료
+                - paragraph [ref=f9e1948]: 쑤잉** | 2025년 03월 07일 19시 25분
+                - generic [ref=f9e1949]:
+                  - generic [ref=f9e1950]: Q
+                  - generic [ref=f9e1951]:
+                    - paragraph [ref=f9e1953]: 킹스인_블루
+                    - generic [ref=f9e1954]: 세트라고 되어있는데 1개 구매시 구성이 컵2 + 받침접시 2 인가요, 컵1 + 받침접시 1 인가요?
+                - generic [ref=f9e1955]:
+                  - generic [ref=f9e1956]: A
+                  - generic [ref=f9e1957]:
+                    - generic [ref=f9e1958]:
+                      - generic [ref=f9e1959]: 코지테이블
+                      - generic [ref=f9e1960]: 2025년 03월 10일 10시 19분
+                    - paragraph [ref=f9e1961]: 안녕하세요 문의 주신 상품은 잔 1 + 소서 1 로 구성되어 있는 상품으로 확인됩니다 이용에 참고 부탁드립니다 감사합니다 :)
+              - article [ref=f9e1962]:
+                - generic [ref=f9e1963]: 비구매 | 상품 | 답변완료
+                - paragraph [ref=f9e1964]: 쥬뉴* | 2025년 02월 09일 21시 31분
+                - generic [ref=f9e1965]:
+                  - generic [ref=f9e1966]: Q
+                  - generic [ref=f9e1967]:
+                    - paragraph [ref=f9e1969]: 킹스인_브라운
+                    - generic [ref=f9e1970]: 브라운은 언제 재입고되나요?
+                - generic [ref=f9e1971]:
+                  - generic [ref=f9e1972]: A
+                  - generic [ref=f9e1973]:
+                    - generic [ref=f9e1974]:
+                      - generic [ref=f9e1975]: 코지테이블
+                      - generic [ref=f9e1976]: 2025년 02월 10일 09시 50분
+                    - paragraph [ref=f9e1977]: 안녕하세요 고객님 문의 주신 상품은 입고 일자 미정으로 현재로서는 자세한 안내가 어려운 점 양해부탁드립니다 감사합니다 :)
+              - article [ref=f9e1978]:
+                - generic [ref=f9e1979]: 구매 | 기타 | 답변완료
+                - paragraph [ref=f9e1980]: 나율** | 2024년 03월 05일 12시 15분
+                - generic [ref=f9e1981]:
+                  - generic [ref=f9e1982]: Q
+                  - generic [ref=f9e1983]: 비밀글입니다.
+              - article [ref=f9e1988]:
+                - generic [ref=f9e1989]: 구매 | 기타 | 답변완료
+                - paragraph [ref=f9e1990]: 냥냥** | 2024년 03월 04일 15시 47분
+                - generic [ref=f9e1991]:
+                  - generic [ref=f9e1992]: Q
+                  - generic [ref=f9e1993]: 비밀글입니다.
+              - navigation "페이지 이동" [ref=f9e1999]:
+                - button "이전 페이지" [disabled]
+                - button "1" [ref=f9e2000] [cursor=pointer]
+                - button "2" [ref=f9e2003] [cursor=pointer]
+                - button "3" [ref=f9e2006] [cursor=pointer]
+                - button "4" [ref=f9e2009] [cursor=pointer]
+                - button "5" [ref=f9e2012] [cursor=pointer]
+                - button "6" [ref=f9e2015] [cursor=pointer]
+                - button "7" [ref=f9e2018] [cursor=pointer]
+                - button "8" [ref=f9e2021] [cursor=pointer]
+                - button "9" [ref=f9e2024] [cursor=pointer]
+                - button "다음 페이지" [ref=f9e2027] [cursor=pointer]
+            - generic [ref=f9e2032]:
+              - heading "배송" [level=2] [ref=f9e2033]
+              - table [ref=f9e2034]:
+                - rowgroup [ref=f9e2035]:
+                  - row [ref=f9e2036]:
+                    - rowheader "배송" [ref=f9e2037]
+                    - cell "일반택배" [ref=f9e2038]
+                  - row [ref=f9e2039]:
+                    - rowheader "배송비" [ref=f9e2040]
+                    - cell "2,500원 (50,000원 이상 구매시 무료배송)" [ref=f9e2041]
+                  - row [ref=f9e2042]:
+                    - rowheader "도서산간 추가 배송비" [ref=f9e2043]
+                    - cell "5,000원" [ref=f9e2044]
+                  - row [ref=f9e2045]:
+                    - rowheader "배송불가 지역" [ref=f9e2046]
+                    - cell "배송불가 지역이 없습니다." [ref=f9e2047]
+                  - row [ref=f9e2048]:
+                    - rowheader "지역별 차등 배송비" [ref=f9e2049]
+                    - cell "3000" [ref=f9e2050]
+            - generic [ref=f9e2051]:
+              - heading "교환/환불" [level=2] [ref=f9e2052]
+              - generic [ref=f9e2053]:
+                - table [ref=f9e2055]:
+                  - rowgroup [ref=f9e2056]:
+                    - row [ref=f9e2057]:
+                      - rowheader "반품배송비" [ref=f9e2058]
+                      - cell "3,000원 (최초 배송비가 무료인 경우 6,000원 부과)" [ref=f9e2059]
+                    - row [ref=f9e2060]:
+                      - rowheader "교환배송비" [ref=f9e2061]
+                      - cell "6,000원" [ref=f9e2062]
+                    - row [ref=f9e2063]:
+                      - rowheader "보내실 곳" [ref=f9e2064]
+                      - cell "경기도 부천시 오정구 내동 213 3층" [ref=f9e2065]
+                - generic [ref=f9e2066]:
+                  - heading "반품/교환 사유에 따른 요청 가능 기간" [level=3] [ref=f9e2067]
+                  - text: 반품 시 먼저 판매자와 연락하셔서 반품사유, 택배사, 배송비, 반품지 주소 등을 협의하신 후 반품상품을 발송해 주시기 바랍니다.
+                  - list [ref=f9e2068]:
+                    - listitem [ref=f9e2069]: 구매자 단순 변심은 상품 수령 후 7일 이내 (구매자 반품배송비 부담)
+                    - listitem [ref=f9e2070]: 표시/광고와 상이, 계약내용과 다르게 이행된 경우 상품 수령 후 3개월 이내, 그 사실을 안 날 또는 알 수 있었던 날로부터 30일 이내.둘 중 하나 경과 시 반품/교환 불가 (판매자 반품배송비 부담)
+                - generic [ref=f9e2071]:
+                  - heading "반품/교환 불가능 사유" [level=3] [ref=f9e2072]
+                  - text: 아래와 같은 경우 반품/교환이 불가능합니다.
+                  - list [ref=f9e2073]:
+                    - listitem [ref=f9e2074]: 반품요청기간이 지난 경우
+                    - listitem [ref=f9e2075]: 구매자의 책임 있는 사유로 상품 등이 멸실 또는 훼손된 경우 (단, 상품의 내용을 확인하기 위하여 포장 등을 훼손한 경우는 제외)
+                    - listitem [ref=f9e2076]: "포장을 개봉하였으나 포장이 훼손되어 상품가치가 현저히 상실된 경우 (예: 식품, 화장품)"
+                    - listitem [ref=f9e2077]: 구매자의 사용 또는 일부 소비에 의하여 상품의 가치가 현저히 감소한 경우 (라벨이 떨어진 의류 또는 태그가 떨어진 명품관 상품인 경우)
+                    - listitem [ref=f9e2078]: "시간의 경과에 의하여 재판매가 곤란할 정도로 상품 등의 가치가 현저히 감소한 경우 (예: 식품, 화장품)"
+                    - listitem [ref=f9e2079]: 고객주문 확인 후 상품제작에 들어가는 주문제작상품
+                    - listitem [ref=f9e2080]: 복제가 가능한 상품 등의 포장을 훼손한 경우 (CD/DVD/GAME/도서의 경우 포장 개봉 시)
+            - generic [ref=f9e2081]:
+              - heading "판매자 정보" [level=2] [ref=f9e2082]
+              - table [ref=f9e2083]:
+                - rowgroup [ref=f9e2084]:
+                  - row [ref=f9e2085]:
+                    - rowheader "상호" [ref=f9e2086]
+                    - cell "주식회사 코지테이블" [ref=f9e2087]
+                  - row [ref=f9e2088]:
+                    - rowheader "대표자" [ref=f9e2089]
+                    - cell "안여경" [ref=f9e2090]
+                  - row [ref=f9e2091]:
+                    - rowheader "사업장소재지" [ref=f9e2092]
+                    - cell "경기 부천시 삼작로178번길 21 3층" [ref=f9e2093]
+                  - row [ref=f9e2094]:
+                    - rowheader "고객센터 전화번호" [ref=f9e2095]
+                    - cell "010-7228-0745" [ref=f9e2096]
+                  - row [ref=f9e2097]:
+                    - rowheader "E-mail" [ref=f9e2098]
+                    - cell "cs@cozytable.co.kr" [ref=f9e2099]
+                  - row [ref=f9e2100]:
+                    - rowheader "사업자 등록번호" [ref=f9e2101]
+                    - cell "624-86-01978" [ref=f9e2102]
+                  - row [ref=f9e2103]:
+                    - rowheader "통신판매업 신고번호" [ref=f9e2104]
+                    - cell "2020-경기부천-2549" [ref=f9e2105]
+            - generic [ref=f9e2108]:
+              - article [ref=f9e2110]:
+                - link [ref=f9e2111] [cursor=pointer]:
+                  - /url: /goods/1174657
+                - generic [ref=f9e2113]:
+                  - button "스크랩" [ref=f9e2114] [cursor=pointer]
+                  - img "상품-썸네일-이미지" [ref=f9e2121]
+                - generic [ref=f9e2122]:
+                  - generic [ref=f9e2124]:
+                    - paragraph [ref=f9e2126]: 코지테이블
+                    - paragraph [ref=f9e2127]: 카페 글로시 커피잔 찻잔세트 3컬러
+                  - generic [ref=f9e2130]:
+                    - generic [ref=f9e2131]: 27%
+                    - generic [ref=f9e2132]: 7,200
+                  - generic [ref=f9e2135]:
+                    - generic [ref=f9e2136]: "4.9"
+                    - generic [aria-hidden] [ref=f9e2141]: ·
+                    - generic [ref=f9e2142]: 리뷰 944
+                  - generic [ref=f9e2143]:
+                    - img "오늘출발뱃지" [ref=f9e2145]
+                    - generic [ref=f9e2146]: 평일 12시까지 결제시
+                    - generic "조건부 무료배송" [ref=f9e2148]
+                    - generic [ref=f9e2151]: 최대 5% 쿠폰
+              - article [ref=f9e2158]:
+                - link [ref=f9e2159] [cursor=pointer]:
+                  - /url: /goods/3489253
+                - generic [ref=f9e2161]:
+                  - button "스크랩" [ref=f9e2162] [cursor=pointer]
+                  - img "상품-썸네일-이미지" [ref=f9e2169]
+                - generic [ref=f9e2170]:
+                  - generic [ref=f9e2172]:
+                    - paragraph [ref=f9e2174]: 시라쿠스
+                    - paragraph [ref=f9e2175]: 뉴욕 킹스인 카페라떼잔 세트 320ml / 4color
+                  - generic [ref=f9e2177]:
+                    - paragraph [ref=f9e2179]: 특별인증가
+                    - generic [ref=f9e2180]:
+                      - generic [ref=f9e2181]: 16%
+                      - generic [ref=f9e2182]: 14,400
+                  - generic [ref=f9e2185]:
+                    - generic [ref=f9e2186]: "5"
+                    - generic [aria-hidden] [ref=f9e2191]: ·
+                    - generic [ref=f9e2192]: 리뷰 2
+                  - generic [ref=f9e2193]:
+                    - img "오늘출발뱃지" [ref=f9e2195]
+                    - generic [ref=f9e2196]: 평일 13시까지 결제시
+                    - generic "조건부 무료배송" [ref=f9e2198]
+                    - generic [ref=f9e2201]: 최대 10% 쿠폰
+              - article [ref=f9e2208]:
+                - link [ref=f9e2209] [cursor=pointer]:
+                  - /url: /goods/1689841
+                - generic [ref=f9e2211]:
+                  - button "스크랩" [ref=f9e2212] [cursor=pointer]
+                  - img "상품-썸네일-이미지" [ref=f9e2219]
+                - generic [ref=f9e2220]:
+                  - generic [ref=f9e2222]:
+                    - paragraph [ref=f9e2224]: 호레카
+                    - paragraph [ref=f9e2225]: 국산 도자기 카페 라떼 카푸치노 커피잔 찻잔 4호 12oz 360ml
+                  - generic [ref=f9e2227]:
+                    - paragraph [ref=f9e2229]: 특별인증가
+                    - generic [ref=f9e2230]:
+                      - generic [ref=f9e2231]: 13%
+                      - generic [ref=f9e2232]: 6,280
+                  - generic [ref=f9e2235]:
+                    - generic [ref=f9e2236]: "4.8"
+                    - generic [aria-hidden] [ref=f9e2241]: ·
+                    - generic [ref=f9e2242]: 리뷰 45
+                  - generic "조건부 무료배송" [ref=f9e2245]
+              - article [ref=f9e2249]:
+                - link [ref=f9e2250] [cursor=pointer]:
+                  - /url: /goods/2581107
+                - generic [ref=f9e2252]:
+                  - button "스크랩" [ref=f9e2253] [cursor=pointer]
+                  - img "상품-썸네일-이미지" [ref=f9e2260]
+                - generic [ref=f9e2261]:
+                  - generic [ref=f9e2263]:
+                    - paragraph [ref=f9e2265]: 시라쿠스
+                    - paragraph [ref=f9e2266]: 뉴욕 킹스인 카푸치노잔 세트 250ml 4colors
+                  - generic [ref=f9e2268]:
+                    - paragraph [ref=f9e2270]: 특별인증가
+                    - generic [ref=f9e2271]:
+                      - generic [ref=f9e2272]: 18%
+                      - generic [ref=f9e2273]: 14,700
+                  - generic [ref=f9e2274]: "12"
+                  - generic [ref=f9e2281]:
+                    - img "오늘출발뱃지" [ref=f9e2283]
+                    - generic [ref=f9e2284]: 평일 12시까지 결제시
+                    - generic "조건부 무료배송" [ref=f9e2286]
+                    - generic [ref=f9e2289]: 최대 10% 쿠폰
+          - generic [ref=f9e2299]:
+            - combobox "타입" [ref=f9e2305] [cursor=pointer]
+            - generic [ref=f9e2309]:
+              - generic [ref=f9e2310]:
+                - generic [ref=f9e2311]: 주문금액
+                - generic [ref=f9e2312]: 0원
+              - button "받지 않은 쿠폰이 더 있어요 쿠폰 받기" [ref=f9e2315] [cursor=pointer]:
+                - generic [ref=f9e2316]: 받지 않은 쿠폰이 더 있어요
+                - generic [ref=f9e2317]: 쿠폰 받기
+              - generic [ref=f9e2324]:
+                - button "스크랩하기" [ref=f9e2325] [cursor=pointer]
+                - button "장바구니" [ref=f9e2330] [cursor=pointer]
+                - button "바로구매" [ref=f9e2333] [cursor=pointer]
+      - button [ref=f9e2433] [cursor=pointer]
+    - contentinfo [ref=f9e2337]:
+      - generic [ref=f9e2338]:
+        - generic [ref=f9e2339]:
+          - link "고객센터" [ref=f9e2341] [cursor=pointer]:
+            - /url: https://ohou.se/customer_center
+          - generic [ref=f9e2344]:
+            - link "1:1 문의 24시간 접수 · 평일 09:00-18:00 답변" [ref=f9e2345] [cursor=pointer]:
+              - /url: https://ohou.se/customer_center/inquiry
+              - generic [ref=f9e2346]:
+                - generic [ref=f9e2347]: 1:1 문의
+                - generic [ref=f9e2348]: 24시간 접수 · 평일 09:00-18:00 답변
+            - 'link "채팅 상담 상품·주문 문의 : 24시간 (상담원 연결 평일 09:00-18:00) 그 외 문의 : 평일 09:00-18:00" [ref=f9e2351] [cursor=pointer]':
+              - /url: https://ohou.se/customer_chat
+              - generic [ref=f9e2352]:
+                - generic [ref=f9e2353]: 채팅 상담
+                - generic [ref=f9e2354]: "상품·주문 문의 : 24시간(상담원 연결 평일 09:00-18:00)그 외 문의 : 평일 09:00-18:00"
+            - 'link "1670-0876 평일 09:00-18:00 · 일요일 : 휴무 토·공휴일 : 원하는날도착 주문건 상담" [ref=f9e2357] [cursor=pointer]':
+              - /url: tel:1670-0876
+              - generic [ref=f9e2358]:
+                - generic [ref=f9e2359]: 1670-0876
+                - generic [ref=f9e2360]: "평일 09:00-18:00 · 일요일 : 휴무토·공휴일 : 원하는날도착 주문건 상담"
+        - generic [ref=f9e2364]:
+          - link "회사소개" [ref=f9e2365] [cursor=pointer]:
+            - /url: https://www.bucketplace.com
+          - link "채용정보" [ref=f9e2366] [cursor=pointer]:
+            - /url: https://www.bucketplace.com/careers
+          - link "이용약관" [ref=f9e2367] [cursor=pointer]:
+            - /url: https://ohou.se/usepolicy
+          - link "개인정보 처리방침" [ref=f9e2368] [cursor=pointer]:
+            - /url: https://ohou.se/privacy
+          - link "공지사항" [ref=f9e2369] [cursor=pointer]:
+            - /url: https://ohou.se/customer_notices
+          - link "권리보호센터" [ref=f9e2370] [cursor=pointer]:
+            - /url: https://safetybucketplace.zendesk.com/hc/ko
+          - link "입점신청" [ref=f9e2371] [cursor=pointer]:
+            - /url: https://partnerbucketplace.zendesk.com/hc/ko/articles/19259629646361-오늘의집-입점안내
+          - link "제휴/광고 문의" [ref=f9e2372] [cursor=pointer]:
+            - /url: https://ohou.se/contacts/new?type=request
+          - link "시공파트너 안내" [ref=f9e2373] [cursor=pointer]:
+            - /url: https://o2o-partner.ohou.se/intro?utm_source=ohouse&utm_medium=web&utm_campaign=prosignup&utm_content=footer
+          - link "파트너 개인정보 처리방침" [ref=f9e2374] [cursor=pointer]:
+            - /url: https://ohou.se/partner_privacy
+          - link "상품광고 소개" [ref=f9e2375] [cursor=pointer]:
+            - /url: https://ohouse-ad.oopy.io
+        - generic [ref=f9e2377]:
+          - generic [ref=f9e2379]:
+            - generic [ref=f9e2380]: "|(주)버킷플레이스"
+            - generic [ref=f9e2381]: "|대표이사 이승재"
+            - generic [ref=f9e2382]:
+              - text: "|"
+              - generic [ref=f9e2383]: 서울 서초구 서초대로74길 4 삼성생명서초타워 25층, 27층
+            - generic [ref=f9e2384]:
+              - text: "|"
+              - link "contact@bucketplace.net" [ref=f9e2385] [cursor=pointer]:
+                - /url: mailto:contact@bucketplace.net
+            - generic [ref=f9e2386]:
+              - text: "|사업자등록번호 119-86-91245"
+              - link "사업자정보확인" [ref=f9e2387] [cursor=pointer]:
+                - /url: https://www.ftc.go.kr/bizCommPop.do?wrkr_no=1198691245
+            - generic [ref=f9e2388]: "|통신판매업신고번호 제2018-서울서초-0580호"
+          - generic [ref=f9e2389]:
+            - text: 고객님이 현금결제한 금액에 대해 우리은행과 채무지급보증 계약을 체결하여 안전거래를 보장하고 있습니다.
+            - link "서비스가입사실확인" [ref=f9e2390] [cursor=pointer]:
+              - /url: https://ohouse.notion.site/da111ffbfc7c45a0a1327e23a7bd5dde
+          - generic [ref=f9e2391]:
+            - generic [ref=f9e2392]:
+              - img "isms 인증 마크" [ref=f9e2393]
+              - generic [ref=f9e2394]: 오늘의집 서비스 운영2024. 09. 08 ~ 2027. 09. 07
+            - img "iso27001 인증 마크" [ref=f9e2396]
+            - link [ref=f9e2398] [cursor=pointer]:
+              - /url: https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS213&mCode=C040050000&nttId=8926
+              - img "pcr 인증 마크" [ref=f9e2399]
+          - generic [ref=f9e2400]: (주)버킷플레이스는 통신판매중개자로 거래 당사자가 아니므로, 판매자가 등록한 상품정보 및 거래 등에 대해 책임을 지지 않습니다. 단, (주)버킷플레이스가 판매자로 등록 판매한 상품은 판매자로서 책임을 부담합니다.
+          - generic [ref=f9e2401]:
+            - link "YouTube" [ref=f9e2402] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCBKtitA1RwY7F32rCniV1dA
+            - link "Instagram" [ref=f9e2407] [cursor=pointer]:
+              - /url: https://www.instagram.com/todayhouse
+            - link "Facebook" [ref=f9e2411] [cursor=pointer]:
+              - /url: https://www.facebook.com/interiortoday
+            - link "Naver Post" [ref=f9e2416] [cursor=pointer]:
+              - /url: https://naver.me/51ckkDZh
+          - paragraph [ref=f9e2422]: Copyright 2014. bucketplace, Co., Ltd. All rights reserved.
+  - alert [ref=f9e2423]
